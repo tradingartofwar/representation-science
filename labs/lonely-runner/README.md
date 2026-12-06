@@ -53,6 +53,8 @@ The experiment should compare at least one conventional exact representation wit
 - [RR-LR-003 — Representation failure is not underlying-system failure](../../records/RR-LR-003-representation-failure-vs-reality.md)
 - [RR-LR-004 — Participant count and independent rank differ](../../records/RR-LR-004-independent-rank.md)
 
+- [RR-LR-006 — When a second wave hides the right answer](../../records/RR-LR-006-wave-ranking.md) · December 6, 2026. Separate evidence of existence, ranking within a grid and recovery beyond it.
+
 ## First experiment
 
 [EXP-001 — Resolution Frontier](../../experiments/EXP-001-resolution-frontier-protocol.md) holds the q=10 A-ray physical system fixed and changes the requested output. It is a protocol, not a completed result.

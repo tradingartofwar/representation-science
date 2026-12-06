@@ -20,6 +20,8 @@ Those episodes suggested an independent research object: **representation adequa
 
 Lonely Runner remains **Laboratory One**, not the owner of the larger inquiry. Compatibility Calculus is one experimental language, not the definition of Representation Science.
 
+[**When a second wave hides the right answer**](records/RR-LR-006-wave-ranking.md) follows two predictions and a missed opening. One failure calls for a different ranking. Another requires a time the search cannot express.
+
 ## Working principles
 
 Adequacy is question-specific. Preserve consequential distinctions. Treat representational failure separately from failure of the underlying reality. Compactness is useful only while the representation remains adequate. Separate participant count from independent structure. Preserve a recovery path to richer state. Let reality correct or replace the language.
