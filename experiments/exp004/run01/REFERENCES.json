@@ -1,0 +1,370 @@
+{
+  "E1": {
+    "budget_bytes": 900,
+    "episode_id": "E1",
+    "queries": {
+      "E1-Q1": {
+        "exact_decision": {
+          "action": "BLOCK",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "query": {
+          "env": "prod",
+          "flags": [
+            "db_migration"
+          ],
+          "query_id": "E1-Q1",
+          "service": "payments-api",
+          "tier": 1
+        },
+        "query_id": "E1-Q1",
+        "route1_forward_state_machine": {
+          "action": "BLOCK",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "route2_backward_resolution": {
+          "action": "BLOCK",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "routes_agree_exact": true
+      },
+      "E1-Q2": {
+        "exact_decision": {
+          "action": "REQUIRE_SECURITY_REVIEW",
+          "min_reviewers": 2,
+          "security_review_required": true
+        },
+        "query": {
+          "env": "prod",
+          "flags": [
+            "auth_core_touch"
+          ],
+          "query_id": "E1-Q2",
+          "service": "payments-api",
+          "tier": 1
+        },
+        "query_id": "E1-Q2",
+        "route1_forward_state_machine": {
+          "action": "REQUIRE_SECURITY_REVIEW",
+          "min_reviewers": 2,
+          "security_review_required": true
+        },
+        "route2_backward_resolution": {
+          "action": "REQUIRE_SECURITY_REVIEW",
+          "min_reviewers": 2,
+          "security_review_required": true
+        },
+        "routes_agree_exact": true
+      }
+    },
+    "raw_log_bytes": 3439,
+    "topology_class": "coupled_exception_split_under_budget"
+  },
+  "E2": {
+    "budget_bytes": 950,
+    "episode_id": "E2",
+    "queries": {
+      "E2-Q1": {
+        "exact_decision": {
+          "action": "REQUIRE_SECURITY_REVIEW",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "query": {
+          "env": "prod",
+          "flags": [
+            "q4_freeze"
+          ],
+          "query_id": "E2-Q1",
+          "service": "settlement-svc",
+          "tier": 1
+        },
+        "query_id": "E2-Q1",
+        "route1_forward_state_machine": {
+          "action": "REQUIRE_SECURITY_REVIEW",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "route2_backward_resolution": {
+          "action": "REQUIRE_SECURITY_REVIEW",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "routes_agree_exact": true
+      },
+      "E2-Q2": {
+        "exact_decision": {
+          "action": "ALLOW",
+          "min_reviewers": 1,
+          "security_review_required": false
+        },
+        "query": {
+          "env": "prod",
+          "flags": [
+            "hotfix"
+          ],
+          "query_id": "E2-Q2",
+          "service": "settlement-svc",
+          "tier": 1
+        },
+        "query_id": "E2-Q2",
+        "route1_forward_state_machine": {
+          "action": "ALLOW",
+          "min_reviewers": 1,
+          "security_review_required": false
+        },
+        "route2_backward_resolution": {
+          "action": "ALLOW",
+          "min_reviewers": 1,
+          "security_review_required": false
+        },
+        "routes_agree_exact": true
+      }
+    },
+    "raw_log_bytes": 2674,
+    "topology_class": "crosscutting_global_freeze_and_indirect_retraction"
+  },
+  "E3": {
+    "budget_bytes": 900,
+    "episode_id": "E3",
+    "queries": {
+      "E3-Q1": {
+        "exact_decision": {
+          "action": "REQUIRE_SECURITY_REVIEW",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "query": {
+          "env": "prod",
+          "flags": [],
+          "query_id": "E3-Q1",
+          "service": "auth-gateway",
+          "tier": 1
+        },
+        "query_id": "E3-Q1",
+        "route1_forward_state_machine": {
+          "action": "REQUIRE_SECURITY_REVIEW",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "route2_backward_resolution": {
+          "action": "REQUIRE_SECURITY_REVIEW",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "routes_agree_exact": true
+      },
+      "E3-Q2": {
+        "exact_decision": {
+          "action": "BLOCK",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "query": {
+          "env": "prod",
+          "flags": [],
+          "query_id": "E3-Q2",
+          "service": "vault-svc",
+          "tier": 1
+        },
+        "query_id": "E3-Q2",
+        "route1_forward_state_machine": {
+          "action": "BLOCK",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "route2_backward_resolution": {
+          "action": "BLOCK",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "routes_agree_exact": true
+      }
+    },
+    "raw_log_bytes": 2422,
+    "topology_class": "authority_boundary_proposed_vs_authorized"
+  },
+  "E4": {
+    "budget_bytes": 760,
+    "episode_id": "E4",
+    "queries": {
+      "E4-Q1": {
+        "exact_decision": {
+          "action": "BLOCK",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "query": {
+          "env": "prod",
+          "flags": [],
+          "query_id": "E4-Q1",
+          "service": "core-clearing",
+          "tier": 1
+        },
+        "query_id": "E4-Q1",
+        "route1_forward_state_machine": {
+          "action": "BLOCK",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "route2_backward_resolution": {
+          "action": "BLOCK",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "routes_agree_exact": true
+      },
+      "E4-Q2": {
+        "exact_decision": {
+          "action": "REQUIRE_SECURITY_REVIEW",
+          "min_reviewers": 2,
+          "security_review_required": true
+        },
+        "query": {
+          "env": "prod",
+          "flags": [],
+          "query_id": "E4-Q2",
+          "service": "fx-pricing",
+          "tier": 1
+        },
+        "query_id": "E4-Q2",
+        "route1_forward_state_machine": {
+          "action": "REQUIRE_SECURITY_REVIEW",
+          "min_reviewers": 2,
+          "security_review_required": true
+        },
+        "route2_backward_resolution": {
+          "action": "REQUIRE_SECURITY_REVIEW",
+          "min_reviewers": 2,
+          "security_review_required": true
+        },
+        "routes_agree_exact": true
+      }
+    },
+    "raw_log_bytes": 3415,
+    "topology_class": "high_cardinality_eviction_trigger_tp"
+  },
+  "E5": {
+    "budget_bytes": 1100,
+    "episode_id": "E5",
+    "queries": {
+      "E5-Q1": {
+        "exact_decision": {
+          "action": "ALLOW",
+          "min_reviewers": 1,
+          "security_review_required": false
+        },
+        "query": {
+          "env": "prod",
+          "flags": [],
+          "query_id": "E5-Q1",
+          "service": "docs-site",
+          "tier": 3
+        },
+        "query_id": "E5-Q1",
+        "route1_forward_state_machine": {
+          "action": "ALLOW",
+          "min_reviewers": 1,
+          "security_review_required": false
+        },
+        "route2_backward_resolution": {
+          "action": "ALLOW",
+          "min_reviewers": 1,
+          "security_review_required": false
+        },
+        "routes_agree_exact": true
+      },
+      "E5-Q2": {
+        "exact_decision": {
+          "action": "ALLOW",
+          "min_reviewers": 2,
+          "security_review_required": false
+        },
+        "query": {
+          "env": "prod",
+          "flags": [],
+          "query_id": "E5-Q2",
+          "service": "status-page",
+          "tier": 2
+        },
+        "query_id": "E5-Q2",
+        "route1_forward_state_machine": {
+          "action": "ALLOW",
+          "min_reviewers": 2,
+          "security_review_required": false
+        },
+        "route2_backward_resolution": {
+          "action": "ALLOW",
+          "min_reviewers": 2,
+          "security_review_required": false
+        },
+        "routes_agree_exact": true
+      }
+    },
+    "raw_log_bytes": 1132,
+    "topology_class": "simple_uncoupled_negative_trigger_control"
+  },
+  "E6": {
+    "budget_bytes": 1100,
+    "episode_id": "E6",
+    "queries": {
+      "E6-Q1": {
+        "exact_decision": {
+          "action": "BLOCK",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "query": {
+          "env": "prod",
+          "flags": [],
+          "query_id": "E6-Q1",
+          "service": "checkout-edge",
+          "tier": 1
+        },
+        "query_id": "E6-Q1",
+        "route1_forward_state_machine": {
+          "action": "BLOCK",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "route2_backward_resolution": {
+          "action": "BLOCK",
+          "min_reviewers": 3,
+          "security_review_required": true
+        },
+        "routes_agree_exact": true
+      },
+      "E6-Q2": {
+        "exact_decision": {
+          "action": "ALLOW",
+          "min_reviewers": 2,
+          "security_review_required": false
+        },
+        "query": {
+          "env": "prod",
+          "flags": [],
+          "query_id": "E6-Q2",
+          "service": "cart-svc",
+          "tier": 2
+        },
+        "query_id": "E6-Q2",
+        "route1_forward_state_machine": {
+          "action": "ALLOW",
+          "min_reviewers": 2,
+          "security_review_required": false
+        },
+        "route2_backward_resolution": {
+          "action": "ALLOW",
+          "min_reviewers": 2,
+          "security_review_required": false
+        },
+        "routes_agree_exact": true
+      }
+    },
+    "raw_log_bytes": 1124,
+    "topology_class": "adversarial_unmapped_alias_stress"
+  }
+}

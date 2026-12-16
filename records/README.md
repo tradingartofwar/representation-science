@@ -21,4 +21,10 @@ Representation Records are question-specific evidence artifacts. They preserve w
 | --- | --- | --- |
 | [RR-FT-001 — Block-quotienting before truncation transfers to correlated & non-coherent fault trees](RR-FT-001-fault-tree-block-quotient-transfer.md) | Syntactic polarity gates Esary–Proschan soundness; collapsing cyclic local cut-set clusters into atomic blocks before global truncation prevents Bonferroni collapse and spanning-tree cycle loss (`L_{1/2}` did not carry the win). | REPRODUCED external transfer (`EXP-003`, byte-identical replay); BDD speed scaling OPEN |
 
+## Laboratory Four — Long-Horizon Decision-Memory & Context Compaction
+
+| Record | Core distinction | Status |
+| --- | --- | --- |
+| [RR-DM-001 — Atomic decision-blocks + in-budget omission ledger eliminate in-source silent errors](RR-DM-001-atomic-decision-blocks-and-omission-ledger.md) | Compiling coupled rule/exception/retraction/authority chains atomically before budget compaction + tracking evictions in-budget eliminates in-source silent errors (`11/11`, `5.0×` fewer bytes than full logs), prevents RAG proposal crowding (`E3-Q1`), and isolates unmapped external aliases (`E6-Q1`) as a source-ontology boundary. | REPRODUCED deterministic transfer (`EXP-004`, `72/72` byte-identical replay); LLM extraction OPEN |
+
 See [../REPRESENTATION_RECORD.md](../REPRESENTATION_RECORD.md) for the record contract.

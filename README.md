@@ -56,6 +56,8 @@ The [October 3 candidate assessment](labs/laboratory-two/assessment-2026-10-03/R
 
 [Laboratory Three — Correlated & Non-Coherent Fault-Tree Reliability](labs/fault-tree-reliability/README.md) qualified Candidate T1 across all eight transfer gates and completed [EXP-003](experiments/EXP-003-results-2026-12-16.md) under freeze `ebd0195` with byte-identical replay verification (`36/36` primary == `36/36` replay, dual exact rational references). See [RR-FT-001](records/RR-FT-001-fault-tree-block-quotient-transfer.md).
 
+[Laboratory Four — Long-Horizon Decision-Memory & Context Compaction](labs/decision-memory/README.md) qualified Candidate T4 + Program D across all eight transfer gates and completed [EXP-004](experiments/EXP-004-results-2026-12-16.md) under freeze `0b98092` with byte-identical replay verification (`72/72` primary == `72/72` replay, `0` byte-budget violations). See [RR-DM-001](records/RR-DM-001-atomic-decision-blocks-and-omission-ledger.md).
+
 ## Current posture
 
 Do not rush to make Representation Science a grand theory. Build it through exact examples.

@@ -1,0 +1,49 @@
+{
+  "all_files_matched": true,
+  "experiment_id": "EXP-004",
+  "files": {
+    "experiments/exp004/arms.py": {
+      "actual_bytes": 16560,
+      "actual_sha256": "abd204af8899dcb5544464f275b421ad38090ed1d5024f537c55a1a25645be50",
+      "expected_bytes": 16560,
+      "expected_sha256": "abd204af8899dcb5544464f275b421ad38090ed1d5024f537c55a1a25645be50",
+      "match": true
+    },
+    "experiments/exp004/instances.py": {
+      "actual_bytes": 18654,
+      "actual_sha256": "b43cb855b6751f3805ef708384d953ef5645825f5241ec199551310531707291",
+      "expected_bytes": 18654,
+      "expected_sha256": "b43cb855b6751f3805ef708384d953ef5645825f5241ec199551310531707291",
+      "match": true
+    },
+    "experiments/exp004/payloads_eval.json": {
+      "actual_bytes": 24283,
+      "actual_sha256": "6e9b693cebe694934e4a433360ecb410b2eb2b92933789468c61c3e07b3845c3",
+      "expected_bytes": 24283,
+      "expected_sha256": "6e9b693cebe694934e4a433360ecb410b2eb2b92933789468c61c3e07b3845c3",
+      "match": true
+    },
+    "experiments/exp004/reference.py": {
+      "actual_bytes": 8189,
+      "actual_sha256": "0b5ebfb38f6c78afdf9356e7a25c4896b87a331251498e2bcfe1545e6f2ad0b7",
+      "expected_bytes": 8189,
+      "expected_sha256": "0b5ebfb38f6c78afdf9356e7a25c4896b87a331251498e2bcfe1545e6f2ad0b7",
+      "match": true
+    },
+    "experiments/exp004/run.py": {
+      "actual_bytes": 20967,
+      "actual_sha256": "9a00b4c538d0d2747edd9cfe7ff9162704fb4d082a76a6aec2ff929ad350ef5b",
+      "expected_bytes": 20967,
+      "expected_sha256": "9a00b4c538d0d2747edd9cfe7ff9162704fb4d082a76a6aec2ff929ad350ef5b",
+      "match": true
+    },
+    "experiments/exp004_verify_run.py": {
+      "actual_bytes": 4688,
+      "actual_sha256": "487436cb5c60217d91b3985557e945b7852461144a01befa0d8440a5c844562c",
+      "expected_bytes": 4688,
+      "expected_sha256": "487436cb5c60217d91b3985557e945b7852461144a01befa0d8440a5c844562c",
+      "match": true
+    }
+  },
+  "manifest_sha256": "8475f83f9cab099cc13dc4077383c1d47d12e5cca744ca2da541707c72203058"
+}

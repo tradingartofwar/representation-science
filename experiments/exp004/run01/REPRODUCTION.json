@@ -1,0 +1,8 @@
+{
+  "byte_identical_replay": true,
+  "expected_record_count": 72,
+  "primary_record_count": 72,
+  "primary_sha256": "7787edf0281c4b8f67ec1a2e9912c95d4e8394d95f836858221f7f773c6dd064",
+  "replay_record_count": 72,
+  "replay_sha256": "7787edf0281c4b8f67ec1a2e9912c95d4e8394d95f836858221f7f773c6dd064"
+}
