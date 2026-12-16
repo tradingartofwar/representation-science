@@ -52,6 +52,10 @@ The experiment should compare at least one conventional exact representation wit
 - [RR-LR-002 — Positive-width summaries can erase existence](../../records/RR-LR-002-isolated-equality.md)
 - [RR-LR-003 — Representation failure is not underlying-system failure](../../records/RR-LR-003-representation-failure-vs-reality.md)
 - [RR-LR-004 — Participant count and independent rank differ](../../records/RR-LR-004-independent-rank.md)
+- [RR-LR-005 — Internal reconstruction](../../records/RR-LR-005-internal-reconstruction.md)
+- [RR-LR-007 — One-sided relaxation rate can certify zero-measure existence](../../records/RR-LR-007-relaxation-rate-zero-measure.md)
+- [RR-LR-008 — Local block-quotienting repairs global low-order truncation](../../records/RR-LR-008-block-quotient-before-truncation.md)
+- [RR-LR-009 — Positivity-preserving normalization avoids exponential multi-scale blowup](../../records/RR-LR-009-positivity-preserving-multiscale-composition.md)
 
 ## First experiment
 
@@ -59,6 +63,7 @@ The experiment should compare at least one conventional exact representation wit
 
 **Completion update — 2026-10-03:** the original protocol above remains a historical freeze. The experiment is now completed under [operational addendum v1](../../experiments/EXP-001-operational-addendum-v1.md). See [results](../../experiments/EXP-001-results-2026-10-03.md) and [RR-LR-005](../../records/RR-LR-005-internal-reconstruction.md): internal reconstruction repairs native R3/R4 limitations without adding source data. All outputs reproduce exactly within the finite declared workload.
 
-## Case studies
+## Case studies and transfer notes
 
-[What a race record preserves — November 28, 2026](2026-11-28-what-the-record-preserves.md) compares identical meeting schedules with different best clearances, a peak whose rank changes with race size, and a representation that predicts the first qualifying time.
+- [What a race record preserves — November 28, 2026](2026-11-28-what-the-record-preserves.md) compares identical meeting schedules with different best clearances, a peak whose rank changes with race size, and a representation that predicts the first qualifying time.
+- [Transfer hypotheses and prospective structural triggers — December 16, 2026](../../notes/WORKING_NOTE_LAB1_TRANSFER_AND_PROSPECTIVE_TRIGGERS_2026_12_16.md) extracts Program D prospective-trigger hypotheses and five candidate real-world transfer directions from December 2026 Laboratory One episodes (`HYPOTHESIS / OPEN`).
