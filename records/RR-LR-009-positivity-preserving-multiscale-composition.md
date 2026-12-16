@@ -1,4 +1,4 @@
-# RR-LR-008 — Positivity-preserving normalization avoids exponential multi-scale blowup
+# RR-LR-009 — Positivity-preserving normalization avoids exponential multi-scale blowup
 
 **Date:** 2026-12-16  
 **Laboratory:** Lonely Runner  

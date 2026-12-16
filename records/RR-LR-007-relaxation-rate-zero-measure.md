@@ -1,4 +1,4 @@
-# RR-LR-006 — One-sided relaxation rate can certify zero-measure existence
+# RR-LR-007 — One-sided relaxation rate can certify zero-measure existence
 
 **Date:** 2026-12-16  
 **Laboratory:** Lonely Runner  

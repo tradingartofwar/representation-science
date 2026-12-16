@@ -1,4 +1,4 @@
-# RR-LR-007 — Local block-quotienting repairs global low-order truncation
+# RR-LR-008 — Local block-quotienting repairs global low-order truncation
 
 **Date:** 2026-12-16  
 **Laboratory:** Lonely Runner  

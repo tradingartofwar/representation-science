@@ -53,9 +53,9 @@ The experiment should compare at least one conventional exact representation wit
 - [RR-LR-003 — Representation failure is not underlying-system failure](../../records/RR-LR-003-representation-failure-vs-reality.md)
 - [RR-LR-004 — Participant count and independent rank differ](../../records/RR-LR-004-independent-rank.md)
 - [RR-LR-005 — Internal reconstruction](../../records/RR-LR-005-internal-reconstruction.md)
-- [RR-LR-006 — One-sided relaxation rate can certify zero-measure existence](../../records/RR-LR-006-relaxation-rate-zero-measure.md)
-- [RR-LR-007 — Local block-quotienting repairs global low-order truncation](../../records/RR-LR-007-block-quotient-before-truncation.md)
-- [RR-LR-008 — Positivity-preserving normalization avoids exponential multi-scale blowup](../../records/RR-LR-008-positivity-preserving-multiscale-composition.md)
+- [RR-LR-007 — One-sided relaxation rate can certify zero-measure existence](../../records/RR-LR-007-relaxation-rate-zero-measure.md)
+- [RR-LR-008 — Local block-quotienting repairs global low-order truncation](../../records/RR-LR-008-block-quotient-before-truncation.md)
+- [RR-LR-009 — Positivity-preserving normalization avoids exponential multi-scale blowup](../../records/RR-LR-009-positivity-preserving-multiscale-composition.md)
 
 ## First experiment
 
