@@ -1,0 +1,158 @@
+{
+  "E1": {
+    "episode_id": "E1",
+    "exact_survival": "243/400",
+    "exact_survival_decimal_6dp": "0.607500",
+    "route1_enumeration": {
+      "failure_probability": "157/400",
+      "num_variables": 13,
+      "route": "exhaustive_bitmask_enumeration",
+      "states_enumerated": 8192,
+      "survival_probability": "243/400",
+      "surviving_states": 1152
+    },
+    "route2_shannon_bdd": {
+      "failure_probability": "157/400",
+      "memo_hits": 6,
+      "num_variables": 13,
+      "recursive_calls": 35,
+      "route": "shannon_bdd_memoized",
+      "survival_probability": "243/400",
+      "unique_nodes": 17
+    },
+    "routes_agree_exact": true,
+    "sla_threshold": "11/20",
+    "topology_class": "non_coherent_dual_mode_2of5_voters",
+    "truly_safe": true
+  },
+  "E2": {
+    "episode_id": "E2",
+    "exact_survival": "101269035/268435456",
+    "exact_survival_decimal_6dp": "0.377257",
+    "route1_enumeration": {
+      "failure_probability": "167166421/268435456",
+      "num_variables": 14,
+      "route": "exhaustive_bitmask_enumeration",
+      "states_enumerated": 16384,
+      "survival_probability": "101269035/268435456",
+      "surviving_states": 375
+    },
+    "route2_shannon_bdd": {
+      "failure_probability": "167166421/268435456",
+      "memo_hits": 38,
+      "num_variables": 14,
+      "recursive_calls": 157,
+      "route": "shannon_bdd_memoized",
+      "survival_probability": "101269035/268435456",
+      "unique_nodes": 78
+    },
+    "routes_agree_exact": true,
+    "sla_threshold": "7/20",
+    "topology_class": "coherent_monotone_multi_voter",
+    "truly_safe": true
+  },
+  "E3": {
+    "episode_id": "E3",
+    "exact_survival": "322944/390625",
+    "exact_survival_decimal_6dp": "0.826737",
+    "route1_enumeration": {
+      "failure_probability": "67681/390625",
+      "num_variables": 12,
+      "route": "exhaustive_bitmask_enumeration",
+      "states_enumerated": 4096,
+      "survival_probability": "322944/390625",
+      "surviving_states": 1200
+    },
+    "route2_shannon_bdd": {
+      "failure_probability": "67681/390625",
+      "memo_hits": 5,
+      "num_variables": 12,
+      "recursive_calls": 53,
+      "route": "shannon_bdd_memoized",
+      "survival_probability": "322944/390625",
+      "unique_nodes": 26
+    },
+    "routes_agree_exact": true,
+    "sla_threshold": "3/4",
+    "topology_class": "sparse_non_coherent_no_cycles",
+    "truly_safe": true
+  },
+  "E4": {
+    "episode_id": "E4",
+    "exact_survival": "11907/31250",
+    "exact_survival_decimal_6dp": "0.381024",
+    "route1_enumeration": {
+      "failure_probability": "19343/31250",
+      "num_variables": 12,
+      "route": "exhaustive_bitmask_enumeration",
+      "states_enumerated": 4096,
+      "survival_probability": "11907/31250",
+      "surviving_states": 576
+    },
+    "route2_shannon_bdd": {
+      "failure_probability": "19343/31250",
+      "memo_hits": 2,
+      "num_variables": 12,
+      "recursive_calls": 23,
+      "route": "shannon_bdd_memoized",
+      "survival_probability": "11907/31250",
+      "unique_nodes": 11
+    },
+    "routes_agree_exact": true,
+    "sla_threshold": "11/20",
+    "topology_class": "unsafe_non_coherent_false_cert_control",
+    "truly_safe": false
+  },
+  "E5": {
+    "episode_id": "E5",
+    "exact_survival": "649815290803/1000000000000",
+    "exact_survival_decimal_6dp": "0.649815",
+    "route1_enumeration": {
+      "failure_probability": "350184709197/1000000000000",
+      "num_variables": 12,
+      "route": "exhaustive_bitmask_enumeration",
+      "states_enumerated": 4096,
+      "survival_probability": "649815290803/1000000000000",
+      "surviving_states": 1123
+    },
+    "route2_shannon_bdd": {
+      "failure_probability": "350184709197/1000000000000",
+      "memo_hits": 30,
+      "num_variables": 12,
+      "recursive_calls": 299,
+      "route": "shannon_bdd_memoized",
+      "survival_probability": "649815290803/1000000000000",
+      "unique_nodes": 149
+    },
+    "routes_agree_exact": true,
+    "sla_threshold": "1/2",
+    "topology_class": "globally_tangled_non_coherent_stress",
+    "truly_safe": true
+  },
+  "E6": {
+    "episode_id": "E6",
+    "exact_survival": "1052298/1953125",
+    "exact_survival_decimal_6dp": "0.538777",
+    "route1_enumeration": {
+      "failure_probability": "900827/1953125",
+      "num_variables": 15,
+      "route": "exhaustive_bitmask_enumeration",
+      "states_enumerated": 32768,
+      "survival_probability": "1052298/1953125",
+      "surviving_states": 3520
+    },
+    "route2_shannon_bdd": {
+      "failure_probability": "900827/1953125",
+      "memo_hits": 28,
+      "num_variables": 15,
+      "recursive_calls": 113,
+      "route": "shannon_bdd_memoized",
+      "survival_probability": "1052298/1953125",
+      "unique_nodes": 56
+    },
+    "routes_agree_exact": true,
+    "sla_threshold": "1/2",
+    "topology_class": "high_multiplicity_asymmetric_non_coherent",
+    "truly_safe": true
+  }
+}

@@ -15,4 +15,10 @@ Representation Records are question-specific evidence artifacts. They preserve w
 | [RR-LR-008 — Local block-quotienting repairs global low-order truncation](RR-LR-008-block-quotient-before-truncation.md) | Collapsing strongly coupled local clusters into exact atomic block probabilities before degree-5 truncation prevents local overlap from poisoning global bounds. | REPRODUCED finite & symbolic checks; analytic theorems HYPOTHESIS |
 | [RR-LR-009 — Positivity-preserving normalization avoids exponential multi-scale blowup](RR-LR-009-positivity-preserving-multiscale-composition.md) | Composing normalized nonnegative probability densities caps every cross-scale spectral coefficient at 1 independently of scale count. | REPRODUCED finite certificates up to 10 scales; analytic theorems HYPOTHESIS |
 
+## Laboratory Three — Correlated & Non-Coherent Fault-Tree Reliability
+
+| Record | Core distinction | Status |
+| --- | --- | --- |
+| [RR-FT-001 — Block-quotienting before truncation transfers to correlated & non-coherent fault trees](RR-FT-001-fault-tree-block-quotient-transfer.md) | Syntactic polarity gates Esary–Proschan soundness; collapsing cyclic local cut-set clusters into atomic blocks before global truncation prevents Bonferroni collapse and spanning-tree cycle loss (`L_{1/2}` did not carry the win). | REPRODUCED external transfer (`EXP-003`, byte-identical replay); BDD speed scaling OPEN |
+
 See [../REPRESENTATION_RECORD.md](../REPRESENTATION_RECORD.md) for the record contract.

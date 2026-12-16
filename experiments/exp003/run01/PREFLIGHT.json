@@ -1,0 +1,49 @@
+{
+  "all_files_matched": true,
+  "experiment_id": "EXP-003",
+  "files": {
+    "experiments/exp003/arms.py": {
+      "actual_bytes": 16424,
+      "actual_sha256": "adbbcafdaa1c1d3af4f2724781ef1f16637846fb3c0219b8944da0a92081c08a",
+      "expected_bytes": 16424,
+      "expected_sha256": "adbbcafdaa1c1d3af4f2724781ef1f16637846fb3c0219b8944da0a92081c08a",
+      "match": true
+    },
+    "experiments/exp003/instances.py": {
+      "actual_bytes": 7945,
+      "actual_sha256": "06f5e387ea5d68974925d2cf3663e3360638d2988c0a538794cc606edff013f4",
+      "expected_bytes": 7945,
+      "expected_sha256": "06f5e387ea5d68974925d2cf3663e3360638d2988c0a538794cc606edff013f4",
+      "match": true
+    },
+    "experiments/exp003/payloads_eval.json": {
+      "actual_bytes": 8742,
+      "actual_sha256": "8a2e8189b70fc737c21d1e43d11de60a3fce0bb196c536aba426d93560990550",
+      "expected_bytes": 8742,
+      "expected_sha256": "8a2e8189b70fc737c21d1e43d11de60a3fce0bb196c536aba426d93560990550",
+      "match": true
+    },
+    "experiments/exp003/reference.py": {
+      "actual_bytes": 8077,
+      "actual_sha256": "248d30fc6badf273c47ba0e9ed3a651297a84775175cf485675095dd492b297b",
+      "expected_bytes": 8077,
+      "expected_sha256": "248d30fc6badf273c47ba0e9ed3a651297a84775175cf485675095dd492b297b",
+      "match": true
+    },
+    "experiments/exp003/run.py": {
+      "actual_bytes": 24847,
+      "actual_sha256": "25d989f00ebaff61efb05742cae73090d4bcc7340f99a8a3fb99d0b73def7020",
+      "expected_bytes": 24847,
+      "expected_sha256": "25d989f00ebaff61efb05742cae73090d4bcc7340f99a8a3fb99d0b73def7020",
+      "match": true
+    },
+    "experiments/exp003_verify_run.py": {
+      "actual_bytes": 5202,
+      "actual_sha256": "a996718289ab454b6a5a18bb305e249734979a454e766e1fed8d578ebea6cd56",
+      "expected_bytes": 5202,
+      "expected_sha256": "a996718289ab454b6a5a18bb305e249734979a454e766e1fed8d578ebea6cd56",
+      "match": true
+    }
+  },
+  "manifest_sha256": "85ea8f01a9d6a2bf2513eaf28ad539ac151fccbfd46323914633954cb54ffd59"
+}

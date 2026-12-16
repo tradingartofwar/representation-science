@@ -1,0 +1,438 @@
+{
+  "primary_timing": [
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E1",
+      "stage": 1,
+      "wall_ns": 27319102
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E1",
+      "stage": 2,
+      "wall_ns": 524
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E1",
+      "stage": 3,
+      "wall_ns": 704395
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E1",
+      "stage": 1,
+      "wall_ns": 299656
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E1",
+      "stage": 2,
+      "wall_ns": 943687
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E1",
+      "stage": 3,
+      "wall_ns": 1078
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E2",
+      "stage": 1,
+      "wall_ns": 199236348
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E2",
+      "stage": 2,
+      "wall_ns": 401
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E2",
+      "stage": 3,
+      "wall_ns": 2787923
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E2",
+      "stage": 1,
+      "wall_ns": 196660
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E2",
+      "stage": 2,
+      "wall_ns": 848483
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E2",
+      "stage": 3,
+      "wall_ns": 1464
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E3",
+      "stage": 1,
+      "wall_ns": 1044319
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E3",
+      "stage": 2,
+      "wall_ns": 272
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E3",
+      "stage": 3,
+      "wall_ns": 887
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E3",
+      "stage": 1,
+      "wall_ns": 1216683
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E3",
+      "stage": 2,
+      "wall_ns": 840
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E3",
+      "stage": 3,
+      "wall_ns": 583
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E4",
+      "stage": 1,
+      "wall_ns": 739898
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E4",
+      "stage": 2,
+      "wall_ns": 234
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E4",
+      "stage": 3,
+      "wall_ns": 447900
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E4",
+      "stage": 1,
+      "wall_ns": 868056
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E4",
+      "stage": 2,
+      "wall_ns": 1053
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E4",
+      "stage": 3,
+      "wall_ns": 421072
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E5",
+      "stage": 1,
+      "wall_ns": 13022872
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E5",
+      "stage": 2,
+      "wall_ns": 275
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E5",
+      "stage": 3,
+      "wall_ns": 871
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E5",
+      "stage": 1,
+      "wall_ns": 163048
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E5",
+      "stage": 2,
+      "wall_ns": 3952224
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E5",
+      "stage": 3,
+      "wall_ns": 711
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E6",
+      "stage": 1,
+      "wall_ns": 197471257
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E6",
+      "stage": 2,
+      "wall_ns": 297
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E6",
+      "stage": 3,
+      "wall_ns": 2009909
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E6",
+      "stage": 1,
+      "wall_ns": 305408
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E6",
+      "stage": 2,
+      "wall_ns": 985460
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E6",
+      "stage": 3,
+      "wall_ns": 982
+    }
+  ],
+  "replay_timing": [
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E1",
+      "stage": 1,
+      "wall_ns": 25469929
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E1",
+      "stage": 2,
+      "wall_ns": 366
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E1",
+      "stage": 3,
+      "wall_ns": 696136
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E1",
+      "stage": 1,
+      "wall_ns": 231527
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E1",
+      "stage": 2,
+      "wall_ns": 776045
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E1",
+      "stage": 3,
+      "wall_ns": 1187
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E2",
+      "stage": 1,
+      "wall_ns": 199149479
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E2",
+      "stage": 2,
+      "wall_ns": 298
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E2",
+      "stage": 3,
+      "wall_ns": 2666356
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E2",
+      "stage": 1,
+      "wall_ns": 209124
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E2",
+      "stage": 2,
+      "wall_ns": 837531
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E2",
+      "stage": 3,
+      "wall_ns": 1006
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E3",
+      "stage": 1,
+      "wall_ns": 1024300
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E3",
+      "stage": 2,
+      "wall_ns": 198
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E3",
+      "stage": 3,
+      "wall_ns": 627
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E3",
+      "stage": 1,
+      "wall_ns": 1216648
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E3",
+      "stage": 2,
+      "wall_ns": 792
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E3",
+      "stage": 3,
+      "wall_ns": 632
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E4",
+      "stage": 1,
+      "wall_ns": 678521
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E4",
+      "stage": 2,
+      "wall_ns": 234
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E4",
+      "stage": 3,
+      "wall_ns": 353690
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E4",
+      "stage": 1,
+      "wall_ns": 821822
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E4",
+      "stage": 2,
+      "wall_ns": 850
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E4",
+      "stage": 3,
+      "wall_ns": 362147
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E5",
+      "stage": 1,
+      "wall_ns": 15763737
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E5",
+      "stage": 2,
+      "wall_ns": 252
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E5",
+      "stage": 3,
+      "wall_ns": 1242
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E5",
+      "stage": 1,
+      "wall_ns": 184680
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E5",
+      "stage": 2,
+      "wall_ns": 4017159
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E5",
+      "stage": 3,
+      "wall_ns": 806
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E6",
+      "stage": 1,
+      "wall_ns": 195942372
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E6",
+      "stage": 2,
+      "wall_ns": 328
+    },
+    {
+      "arm": "B_COMPETENT",
+      "episode_id": "E6",
+      "stage": 3,
+      "wall_ns": 2106225
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E6",
+      "stage": 1,
+      "wall_ns": 340991
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E6",
+      "stage": 2,
+      "wall_ns": 1106551
+    },
+    {
+      "arm": "T_ADAPTIVE",
+      "episode_id": "E6",
+      "stage": 3,
+      "wall_ns": 1011
+    }
+  ]
+}

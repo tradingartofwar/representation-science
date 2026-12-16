@@ -5,6 +5,7 @@ Experiments vary a declared representation variable while preserving enough of t
 ## Completed
 
 - [EXP-001 — results and interpretation](EXP-001-results-2026-10-03.md): completed under freeze `96141bf`. All 160 retained-only queries and 43 triggered source recoveries completed, and outputs reproduce exactly. The [original conceptual protocol](EXP-001-resolution-frontier-protocol.md) is preserved unchanged.
+- [EXP-003 — correlated & non-coherent fault-tree transfer results](EXP-003-results-2026-12-16.md): completed and integrity-verified (`VERIFIED_PASS`) under freeze `ebd0195`. All 36 primary and 36 replay invocations reproduce byte-for-byte with dual exact rational reference agreement. Establishes bounded H1 external conformance and bounded H2 advantage over ungrouped conventional bounds (`3` `T`-only certifications, `0` regressions, `3` ties; `3 TP, 2 TN, 0 FN, 1 FP` prospective trigger); runtime advantage over exact global BDD remains `OPEN`, and a post-freeze `E5` cap-accounting defect is preserved without silent patching. See [protocol](EXP-003-fault-tree-transfer-protocol.md) and [RR-FT-001](../records/RR-FT-001-fault-tree-block-quotient-transfer.md).
 
 ## Executed, stopped at artifact verification
 

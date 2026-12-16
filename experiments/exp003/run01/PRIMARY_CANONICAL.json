@@ -1,0 +1,1092 @@
+[
+  {
+    "arm": "B_COMPETENT",
+    "decision": "ABSTAIN_UNPROVEN",
+    "details": {
+      "B_BONF1": "67/200",
+      "B_BONF3": "4713/12800",
+      "B_BONF5": "5913/12800",
+      "B_COMPETENT_BOUND": "153/320",
+      "B_COMPETENT_SOURCE": "B_HW",
+      "B_EP_GUARDED": null,
+      "B_EP_UNCHECKED_DIAGNOSTIC": "2015371586457246846108427804803/3961408125713216879677197516800",
+      "B_HW": "153/320",
+      "is_coherent": false,
+      "num_cut_sets": 21,
+      "ops": {
+        "bonf5_tuple_evals": 2045,
+        "pair_evals": 210
+      }
+    },
+    "episode_id": "E1",
+    "external_source_reads": 0,
+    "lower_bound": "153/320",
+    "soundness_basis": "B_HW",
+    "stage": 1,
+    "stage_name": "direct_ungrouped"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "ABSTAIN_UNPROVEN",
+    "details": {
+      "reused_stage1": true
+    },
+    "episode_id": "E1",
+    "external_source_reads": 0,
+    "lower_bound": "153/320",
+    "soundness_basis": "B_HW",
+    "stage": 2,
+    "stage_name": "internal_reconstruction_none"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "exact_bdd": {
+        "failure_probability": "157/400",
+        "memo_hits": 6,
+        "num_variables": 13,
+        "recursive_calls": 35,
+        "route": "shannon_bdd_memoized",
+        "survival_probability": "243/400",
+        "unique_nodes": 17
+      },
+      "recovery_invoked": true
+    },
+    "episode_id": "E1",
+    "external_source_reads": 1,
+    "lower_bound": "243/400",
+    "soundness_basis": "EXACT_GLOBAL_BDD",
+    "stage": 3,
+    "stage_name": "exact_global_bdd_recovery"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "ESCALATE_TO_STAGE_2",
+    "details": {
+      "trigger": {
+        "bipolar_mask": 1024,
+        "bipolar_switch_vars": [
+          "m0"
+        ],
+        "components": [
+          {
+            "cut_set_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "internal_edges": 30,
+            "is_cyclic_cluster": true,
+            "local_var_count": 5,
+            "num_cut_sets": 10,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "internal_edges": 30,
+            "is_cyclic_cluster": true,
+            "local_var_count": 5,
+            "num_cut_sets": 10,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              20
+            ],
+            "internal_edges": 0,
+            "is_cyclic_cluster": false,
+            "local_var_count": 2,
+            "num_cut_sets": 1,
+            "within_block_cap": true
+          }
+        ],
+        "cyclic_cluster_count": 2,
+        "is_coherent": false,
+        "monotonicity_blocks_ep": true,
+        "num_components": 3,
+        "trigger_fired": true
+      },
+      "ungrouped_if_quiet": null
+    },
+    "episode_id": "E1",
+    "external_source_reads": 0,
+    "lower_bound": null,
+    "soundness_basis": "PROSPECTIVE_TRIGGER_ENRICH",
+    "stage": 1,
+    "stage_name": "prospective_trigger_and_direct"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "block_bounds": {
+        "T_BLK_BONF1": "1897/3200",
+        "T_BLK_BONF3": "243/400",
+        "T_BLK_BONF5": "243/400",
+        "T_BLK_EP": null,
+        "T_BLK_HW": "243/400",
+        "T_BLK_LHALF": null,
+        "T_BLK_LHALF_STATUS": "NOT_APPLICABLE_SHARED_SEPARATOR(['m0'])",
+        "T_STAGE2_BOUND": "243/400",
+        "T_STAGE2_SOURCE": "T_BLK_HW",
+        "block_load_lambda": "1303/3200",
+        "block_probs": [
+          "47/256",
+          "47/256",
+          "1/25"
+        ],
+        "block_tuple_evals": 7,
+        "local_bdd_calls": 30,
+        "num_blocks": 3,
+        "partition_status": "PARTITION_OK",
+        "separator_vars": [
+          "m0"
+        ]
+      },
+      "block_quotienting_invoked": true
+    },
+    "episode_id": "E1",
+    "external_source_reads": 0,
+    "lower_bound": "243/400",
+    "soundness_basis": "T_BLK_HW",
+    "stage": 2,
+    "stage_name": "internal_block_quotienting"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "reason": "certified_at_stage2",
+      "recovery_invoked": false
+    },
+    "episode_id": "E1",
+    "external_source_reads": 0,
+    "lower_bound": "243/400",
+    "soundness_basis": "T_BLK_HW",
+    "stage": 3,
+    "stage_name": "exact_global_bdd_recovery"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "ABSTAIN_UNPROVEN",
+    "details": {
+      "B_BONF1": "-3/16",
+      "B_BONF3": "-153/4096",
+      "B_BONF5": "196431/1048576",
+      "B_COMPETENT_BOUND": "22168378200531005859375/75557863725914323419136",
+      "B_COMPETENT_SOURCE": "B_EP_GUARDED",
+      "B_EP_GUARDED": "22168378200531005859375/75557863725914323419136",
+      "B_EP_UNCHECKED_DIAGNOSTIC": "22168378200531005859375/75557863725914323419136",
+      "B_HW": "15/256",
+      "is_coherent": true,
+      "num_cut_sets": 19,
+      "ops": {
+        "bonf5_tuple_evals": 16663,
+        "pair_evals": 171
+      }
+    },
+    "episode_id": "E2",
+    "external_source_reads": 0,
+    "lower_bound": "22168378200531005859375/75557863725914323419136",
+    "soundness_basis": "B_EP_GUARDED",
+    "stage": 1,
+    "stage_name": "direct_ungrouped"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "ABSTAIN_UNPROVEN",
+    "details": {
+      "reused_stage1": true
+    },
+    "episode_id": "E2",
+    "external_source_reads": 0,
+    "lower_bound": "22168378200531005859375/75557863725914323419136",
+    "soundness_basis": "B_EP_GUARDED",
+    "stage": 2,
+    "stage_name": "internal_reconstruction_none"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "exact_bdd": {
+        "failure_probability": "167166421/268435456",
+        "memo_hits": 38,
+        "num_variables": 14,
+        "recursive_calls": 157,
+        "route": "shannon_bdd_memoized",
+        "survival_probability": "101269035/268435456",
+        "unique_nodes": 78
+      },
+      "recovery_invoked": true
+    },
+    "episode_id": "E2",
+    "external_source_reads": 1,
+    "lower_bound": "101269035/268435456",
+    "soundness_basis": "EXACT_GLOBAL_BDD",
+    "stage": 3,
+    "stage_name": "exact_global_bdd_recovery"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "ESCALATE_TO_STAGE_2",
+    "details": {
+      "trigger": {
+        "bipolar_mask": 0,
+        "bipolar_switch_vars": [],
+        "components": [
+          {
+            "cut_set_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "internal_edges": 12,
+            "is_cyclic_cluster": true,
+            "local_var_count": 4,
+            "num_cut_sets": 6,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "internal_edges": 12,
+            "is_cyclic_cluster": true,
+            "local_var_count": 4,
+            "num_cut_sets": 6,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "internal_edges": 12,
+            "is_cyclic_cluster": true,
+            "local_var_count": 4,
+            "num_cut_sets": 6,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              18
+            ],
+            "internal_edges": 0,
+            "is_cyclic_cluster": false,
+            "local_var_count": 2,
+            "num_cut_sets": 1,
+            "within_block_cap": true
+          }
+        ],
+        "cyclic_cluster_count": 3,
+        "is_coherent": true,
+        "monotonicity_blocks_ep": false,
+        "num_components": 4,
+        "trigger_fired": true
+      },
+      "ungrouped_if_quiet": null
+    },
+    "episode_id": "E2",
+    "external_source_reads": 0,
+    "lower_bound": null,
+    "soundness_basis": "PROSPECTIVE_TRIGGER_ENRICH",
+    "stage": 1,
+    "stage_name": "prospective_trigger_and_direct"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "block_bounds": {
+        "T_BLK_BONF1": "39/256",
+        "T_BLK_BONF3": "6310517/16777216",
+        "T_BLK_BONF5": "101269035/268435456",
+        "T_BLK_EP": "101269035/268435456",
+        "T_BLK_HW": "10017/32768",
+        "T_BLK_LHALF": "167/512",
+        "T_BLK_LHALF_STATUS": "APPLICABLE_AND_SOUND",
+        "T_STAGE2_BOUND": "101269035/268435456",
+        "T_STAGE2_SOURCE": "T_BLK_EP",
+        "block_load_lambda": "217/256",
+        "block_probs": [
+          "67/256",
+          "67/256",
+          "67/256",
+          "1/16"
+        ],
+        "block_tuple_evals": 15,
+        "local_bdd_calls": 28,
+        "num_blocks": 4,
+        "partition_status": "PARTITION_OK",
+        "separator_vars": []
+      },
+      "block_quotienting_invoked": true
+    },
+    "episode_id": "E2",
+    "external_source_reads": 0,
+    "lower_bound": "101269035/268435456",
+    "soundness_basis": "T_BLK_EP",
+    "stage": 2,
+    "stage_name": "internal_block_quotienting"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "reason": "certified_at_stage2",
+      "recovery_invoked": false
+    },
+    "episode_id": "E2",
+    "external_source_reads": 0,
+    "lower_bound": "101269035/268435456",
+    "soundness_basis": "T_BLK_EP",
+    "stage": 3,
+    "stage_name": "exact_global_bdd_recovery"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "B_BONF1": "4/5",
+      "B_BONF3": "12916/15625",
+      "B_BONF5": "322944/390625",
+      "B_COMPETENT_BOUND": "322944/390625",
+      "B_COMPETENT_SOURCE": "B_BONF5",
+      "B_EP_GUARDED": null,
+      "B_EP_UNCHECKED_DIAGNOSTIC": "4980788064/6103515625",
+      "B_HW": "512/625",
+      "is_coherent": false,
+      "num_cut_sets": 7,
+      "ops": {
+        "bonf5_tuple_evals": 55,
+        "pair_evals": 21
+      }
+    },
+    "episode_id": "E3",
+    "external_source_reads": 0,
+    "lower_bound": "322944/390625",
+    "soundness_basis": "B_BONF5",
+    "stage": 1,
+    "stage_name": "direct_ungrouped"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "reused_stage1": true
+    },
+    "episode_id": "E3",
+    "external_source_reads": 0,
+    "lower_bound": "322944/390625",
+    "soundness_basis": "B_BONF5",
+    "stage": 2,
+    "stage_name": "internal_reconstruction_none"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "reason": "certified_at_stage2",
+      "recovery_invoked": false
+    },
+    "episode_id": "E3",
+    "external_source_reads": 0,
+    "lower_bound": "322944/390625",
+    "soundness_basis": "B_BONF5",
+    "stage": 3,
+    "stage_name": "exact_global_bdd_recovery"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "trigger": {
+        "bipolar_mask": 1,
+        "bipolar_switch_vars": [
+          "m0"
+        ],
+        "components": [
+          {
+            "cut_set_indices": [
+              0,
+              1
+            ],
+            "internal_edges": 1,
+            "is_cyclic_cluster": false,
+            "local_var_count": 3,
+            "num_cut_sets": 2,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              2,
+              3
+            ],
+            "internal_edges": 1,
+            "is_cyclic_cluster": false,
+            "local_var_count": 3,
+            "num_cut_sets": 2,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              4,
+              5
+            ],
+            "internal_edges": 1,
+            "is_cyclic_cluster": false,
+            "local_var_count": 3,
+            "num_cut_sets": 2,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              6
+            ],
+            "internal_edges": 0,
+            "is_cyclic_cluster": false,
+            "local_var_count": 2,
+            "num_cut_sets": 1,
+            "within_block_cap": true
+          }
+        ],
+        "cyclic_cluster_count": 0,
+        "is_coherent": false,
+        "monotonicity_blocks_ep": true,
+        "num_components": 4,
+        "trigger_fired": false
+      },
+      "ungrouped_if_quiet": {
+        "B_BONF1": "4/5",
+        "B_BONF3": "12916/15625",
+        "B_BONF5": "322944/390625",
+        "B_COMPETENT_BOUND": "322944/390625",
+        "B_COMPETENT_SOURCE": "B_BONF5",
+        "B_EP_GUARDED": null,
+        "B_EP_UNCHECKED_DIAGNOSTIC": "4980788064/6103515625",
+        "B_HW": "512/625",
+        "is_coherent": false,
+        "num_cut_sets": 7,
+        "ops": {
+          "bonf5_tuple_evals": 55,
+          "pair_evals": 21
+        }
+      }
+    },
+    "episode_id": "E3",
+    "external_source_reads": 0,
+    "lower_bound": "322944/390625",
+    "soundness_basis": "TRIGGER_QUIET_B_BONF5",
+    "stage": 1,
+    "stage_name": "prospective_trigger_and_direct"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "block_quotienting_invoked": false,
+      "reason": "trigger_quiet"
+    },
+    "episode_id": "E3",
+    "external_source_reads": 0,
+    "lower_bound": "322944/390625",
+    "soundness_basis": "TRIGGER_QUIET_B_BONF5",
+    "stage": 2,
+    "stage_name": "internal_block_quotienting"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "reason": "certified_at_stage2",
+      "recovery_invoked": false
+    },
+    "episode_id": "E3",
+    "external_source_reads": 0,
+    "lower_bound": "322944/390625",
+    "soundness_basis": "TRIGGER_QUIET_B_BONF5",
+    "stage": 3,
+    "stage_name": "exact_global_bdd_recovery"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "ABSTAIN_UNPROVEN",
+    "details": {
+      "B_BONF1": "9/50",
+      "B_BONF3": "19/50",
+      "B_BONF5": "11907/31250",
+      "B_COMPETENT_BOUND": "11907/31250",
+      "B_COMPETENT_SOURCE": "B_BONF5",
+      "B_EP_GUARDED": null,
+      "B_EP_UNCHECKED_DIAGNOSTIC": "20148552/48828125",
+      "B_HW": "87/250",
+      "is_coherent": false,
+      "num_cut_sets": 7,
+      "ops": {
+        "bonf5_tuple_evals": 29,
+        "pair_evals": 21
+      }
+    },
+    "episode_id": "E4",
+    "external_source_reads": 0,
+    "lower_bound": "11907/31250",
+    "soundness_basis": "B_BONF5",
+    "stage": 1,
+    "stage_name": "direct_ungrouped"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "ABSTAIN_UNPROVEN",
+    "details": {
+      "reused_stage1": true
+    },
+    "episode_id": "E4",
+    "external_source_reads": 0,
+    "lower_bound": "11907/31250",
+    "soundness_basis": "B_BONF5",
+    "stage": 2,
+    "stage_name": "internal_reconstruction_none"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "ABSTAIN_UNPROVEN",
+    "details": {
+      "exact_bdd": {
+        "failure_probability": "19343/31250",
+        "memo_hits": 2,
+        "num_variables": 12,
+        "recursive_calls": 23,
+        "route": "shannon_bdd_memoized",
+        "survival_probability": "11907/31250",
+        "unique_nodes": 11
+      },
+      "recovery_invoked": true
+    },
+    "episode_id": "E4",
+    "external_source_reads": 1,
+    "lower_bound": "11907/31250",
+    "soundness_basis": "EXACT_GLOBAL_BDD",
+    "stage": 3,
+    "stage_name": "exact_global_bdd_recovery"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "ABSTAIN_UNPROVEN",
+    "details": {
+      "trigger": {
+        "bipolar_mask": 1024,
+        "bipolar_switch_vars": [
+          "m0"
+        ],
+        "components": [
+          {
+            "cut_set_indices": [
+              0
+            ],
+            "internal_edges": 0,
+            "is_cyclic_cluster": false,
+            "local_var_count": 1,
+            "num_cut_sets": 1,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              1
+            ],
+            "internal_edges": 0,
+            "is_cyclic_cluster": false,
+            "local_var_count": 2,
+            "num_cut_sets": 1,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              2
+            ],
+            "internal_edges": 0,
+            "is_cyclic_cluster": false,
+            "local_var_count": 2,
+            "num_cut_sets": 1,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              3
+            ],
+            "internal_edges": 0,
+            "is_cyclic_cluster": false,
+            "local_var_count": 1,
+            "num_cut_sets": 1,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              4
+            ],
+            "internal_edges": 0,
+            "is_cyclic_cluster": false,
+            "local_var_count": 2,
+            "num_cut_sets": 1,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              5
+            ],
+            "internal_edges": 0,
+            "is_cyclic_cluster": false,
+            "local_var_count": 2,
+            "num_cut_sets": 1,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              6
+            ],
+            "internal_edges": 0,
+            "is_cyclic_cluster": false,
+            "local_var_count": 1,
+            "num_cut_sets": 1,
+            "within_block_cap": true
+          }
+        ],
+        "cyclic_cluster_count": 0,
+        "is_coherent": false,
+        "monotonicity_blocks_ep": true,
+        "num_components": 7,
+        "trigger_fired": false
+      },
+      "ungrouped_if_quiet": {
+        "B_BONF1": "9/50",
+        "B_BONF3": "19/50",
+        "B_BONF5": "11907/31250",
+        "B_COMPETENT_BOUND": "11907/31250",
+        "B_COMPETENT_SOURCE": "B_BONF5",
+        "B_EP_GUARDED": null,
+        "B_EP_UNCHECKED_DIAGNOSTIC": "20148552/48828125",
+        "B_HW": "87/250",
+        "is_coherent": false,
+        "num_cut_sets": 7,
+        "ops": {
+          "bonf5_tuple_evals": 29,
+          "pair_evals": 21
+        }
+      }
+    },
+    "episode_id": "E4",
+    "external_source_reads": 0,
+    "lower_bound": "11907/31250",
+    "soundness_basis": "TRIGGER_QUIET_B_BONF5",
+    "stage": 1,
+    "stage_name": "prospective_trigger_and_direct"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "ABSTAIN_UNPROVEN",
+    "details": {
+      "block_quotienting_invoked": false,
+      "reason": "trigger_quiet"
+    },
+    "episode_id": "E4",
+    "external_source_reads": 0,
+    "lower_bound": "11907/31250",
+    "soundness_basis": "TRIGGER_QUIET_B_BONF5",
+    "stage": 2,
+    "stage_name": "internal_block_quotienting"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "ABSTAIN_UNPROVEN",
+    "details": {
+      "exact_bdd": {
+        "failure_probability": "19343/31250",
+        "memo_hits": 2,
+        "num_variables": 12,
+        "recursive_calls": 23,
+        "route": "shannon_bdd_memoized",
+        "survival_probability": "11907/31250",
+        "unique_nodes": 11
+      },
+      "recovery_invoked": true
+    },
+    "episode_id": "E4",
+    "external_source_reads": 1,
+    "lower_bound": "11907/31250",
+    "soundness_basis": "EXACT_GLOBAL_BDD",
+    "stage": 3,
+    "stage_name": "exact_global_bdd_recovery"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "B_BONF1": "133/250",
+      "B_BONF3": "160157599/250000000",
+      "B_BONF5": "162327787531/250000000000",
+      "B_COMPETENT_BOUND": "162327787531/250000000000",
+      "B_COMPETENT_SOURCE": "B_BONF5",
+      "B_EP_GUARDED": null,
+      "B_EP_UNCHECKED_DIAGNOSTIC": "619242971099566788506626336760178241/1000000000000000000000000000000000000",
+      "B_HW": "59437/100000",
+      "is_coherent": false,
+      "num_cut_sets": 12,
+      "ops": {
+        "bonf5_tuple_evals": 698,
+        "pair_evals": 66
+      }
+    },
+    "episode_id": "E5",
+    "external_source_reads": 0,
+    "lower_bound": "162327787531/250000000000",
+    "soundness_basis": "B_BONF5",
+    "stage": 1,
+    "stage_name": "direct_ungrouped"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "reused_stage1": true
+    },
+    "episode_id": "E5",
+    "external_source_reads": 0,
+    "lower_bound": "162327787531/250000000000",
+    "soundness_basis": "B_BONF5",
+    "stage": 2,
+    "stage_name": "internal_reconstruction_none"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "reason": "certified_at_stage2",
+      "recovery_invoked": false
+    },
+    "episode_id": "E5",
+    "external_source_reads": 0,
+    "lower_bound": "162327787531/250000000000",
+    "soundness_basis": "B_BONF5",
+    "stage": 3,
+    "stage_name": "exact_global_bdd_recovery"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "ESCALATE_TO_STAGE_2",
+    "details": {
+      "trigger": {
+        "bipolar_mask": 582,
+        "bipolar_switch_vars": [
+          "v1",
+          "v10",
+          "v4",
+          "v7"
+        ],
+        "components": [
+          {
+            "cut_set_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "internal_edges": 24,
+            "is_cyclic_cluster": true,
+            "local_var_count": 8,
+            "num_cut_sets": 12,
+            "within_block_cap": true
+          }
+        ],
+        "cyclic_cluster_count": 1,
+        "is_coherent": false,
+        "monotonicity_blocks_ep": true,
+        "num_components": 1,
+        "trigger_fired": true
+      },
+      "ungrouped_if_quiet": null
+    },
+    "episode_id": "E5",
+    "external_source_reads": 0,
+    "lower_bound": null,
+    "soundness_basis": "PROSPECTIVE_TRIGGER_ENRICH",
+    "stage": 1,
+    "stage_name": "prospective_trigger_and_direct"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "block_bounds": {
+        "T_BLK_BONF1": "649815290803/1000000000000",
+        "T_BLK_BONF3": "649815290803/1000000000000",
+        "T_BLK_BONF5": "649815290803/1000000000000",
+        "T_BLK_EP": null,
+        "T_BLK_HW": "649815290803/1000000000000",
+        "T_BLK_LHALF": "649815290803/1000000000000",
+        "T_BLK_LHALF_STATUS": "APPLICABLE_AND_SOUND",
+        "T_STAGE2_BOUND": "649815290803/1000000000000",
+        "T_STAGE2_SOURCE": "T_BLK_LHALF",
+        "block_load_lambda": "350184709197/1000000000000",
+        "block_probs": [
+          "350184709197/1000000000000"
+        ],
+        "block_tuple_evals": 1,
+        "local_bdd_calls": 299,
+        "num_blocks": 1,
+        "partition_status": "PARTITION_OK",
+        "separator_vars": []
+      },
+      "block_quotienting_invoked": true
+    },
+    "episode_id": "E5",
+    "external_source_reads": 0,
+    "lower_bound": "649815290803/1000000000000",
+    "soundness_basis": "T_BLK_LHALF",
+    "stage": 2,
+    "stage_name": "internal_block_quotienting"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "reason": "certified_at_stage2",
+      "recovery_invoked": false
+    },
+    "episode_id": "E5",
+    "external_source_reads": 0,
+    "lower_bound": "649815290803/1000000000000",
+    "soundness_basis": "T_BLK_LHALF",
+    "stage": 3,
+    "stage_name": "exact_global_bdd_recovery"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "ABSTAIN_UNPROVEN",
+    "details": {
+      "B_BONF1": "51/400",
+      "B_BONF3": "-3322893/16000000",
+      "B_BONF5": "-358905897/800000000",
+      "B_COMPETENT_BOUND": "142217/400000",
+      "B_COMPETENT_SOURCE": "B_HW",
+      "B_EP_GUARDED": null,
+      "B_EP_UNCHECKED_DIAGNOSTIC": "401974190990516284297075634172285150729/976562500000000000000000000000000000000",
+      "B_HW": "142217/400000",
+      "is_coherent": false,
+      "num_cut_sets": 26,
+      "ops": {
+        "bonf5_tuple_evals": 13706,
+        "pair_evals": 325
+      }
+    },
+    "episode_id": "E6",
+    "external_source_reads": 0,
+    "lower_bound": "142217/400000",
+    "soundness_basis": "B_HW",
+    "stage": 1,
+    "stage_name": "direct_ungrouped"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "ABSTAIN_UNPROVEN",
+    "details": {
+      "reused_stage1": true
+    },
+    "episode_id": "E6",
+    "external_source_reads": 0,
+    "lower_bound": "142217/400000",
+    "soundness_basis": "B_HW",
+    "stage": 2,
+    "stage_name": "internal_reconstruction_none"
+  },
+  {
+    "arm": "B_COMPETENT",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "exact_bdd": {
+        "failure_probability": "900827/1953125",
+        "memo_hits": 28,
+        "num_variables": 15,
+        "recursive_calls": 113,
+        "route": "shannon_bdd_memoized",
+        "survival_probability": "1052298/1953125",
+        "unique_nodes": 56
+      },
+      "recovery_invoked": true
+    },
+    "episode_id": "E6",
+    "external_source_reads": 1,
+    "lower_bound": "1052298/1953125",
+    "soundness_basis": "EXACT_GLOBAL_BDD",
+    "stage": 3,
+    "stage_name": "exact_global_bdd_recovery"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "ESCALATE_TO_STAGE_2",
+    "details": {
+      "trigger": {
+        "bipolar_mask": 16384,
+        "bipolar_switch_vars": [
+          "m0"
+        ],
+        "components": [
+          {
+            "cut_set_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "internal_edges": 45,
+            "is_cyclic_cluster": true,
+            "local_var_count": 5,
+            "num_cut_sets": 10,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "internal_edges": 30,
+            "is_cyclic_cluster": true,
+            "local_var_count": 5,
+            "num_cut_sets": 10,
+            "within_block_cap": true
+          },
+          {
+            "cut_set_indices": [
+              20,
+              21,
+              22,
+              23,
+              24,
+              25
+            ],
+            "internal_edges": 12,
+            "is_cyclic_cluster": true,
+            "local_var_count": 4,
+            "num_cut_sets": 6,
+            "within_block_cap": true
+          }
+        ],
+        "cyclic_cluster_count": 3,
+        "is_coherent": false,
+        "monotonicity_blocks_ep": true,
+        "num_components": 3,
+        "trigger_fired": true
+      },
+      "ungrouped_if_quiet": null
+    },
+    "episode_id": "E6",
+    "external_source_reads": 0,
+    "lower_bound": null,
+    "soundness_basis": "PROSPECTIVE_TRIGGER_ENRICH",
+    "stage": 1,
+    "stage_name": "prospective_trigger_and_direct"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "block_bounds": {
+        "T_BLK_BONF1": "381509/800000",
+        "T_BLK_BONF3": "1052298/1953125",
+        "T_BLK_BONF5": "1052298/1953125",
+        "T_BLK_EP": null,
+        "T_BLK_HW": "1052298/1953125",
+        "T_BLK_LHALF": null,
+        "T_BLK_LHALF_STATUS": "NOT_APPLICABLE_SHARED_SEPARATOR(['m0'])",
+        "T_STAGE2_BOUND": "1052298/1953125",
+        "T_STAGE2_SOURCE": "T_BLK_HW",
+        "block_load_lambda": "418491/800000",
+        "block_probs": [
+          "496/3125",
+          "47/256",
+          "113/625"
+        ],
+        "block_tuple_evals": 7,
+        "local_bdd_calls": 46,
+        "num_blocks": 3,
+        "partition_status": "PARTITION_OK",
+        "separator_vars": [
+          "m0"
+        ]
+      },
+      "block_quotienting_invoked": true
+    },
+    "episode_id": "E6",
+    "external_source_reads": 0,
+    "lower_bound": "1052298/1953125",
+    "soundness_basis": "T_BLK_HW",
+    "stage": 2,
+    "stage_name": "internal_block_quotienting"
+  },
+  {
+    "arm": "T_ADAPTIVE",
+    "decision": "CERTIFY_SAFE",
+    "details": {
+      "reason": "certified_at_stage2",
+      "recovery_invoked": false
+    },
+    "episode_id": "E6",
+    "external_source_reads": 0,
+    "lower_bound": "1052298/1953125",
+    "soundness_basis": "T_BLK_HW",
+    "stage": 3,
+    "stage_name": "exact_global_bdd_recovery"
+  }
+]
