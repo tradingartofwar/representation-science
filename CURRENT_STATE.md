@@ -1,8 +1,8 @@
 # Current State
 
-**Updated:** 2026-10-08
+**Updated:** 2026-12-16
 
-Representation Science has completed EXP-001 in Laboratory One. EXP-002 in Laboratory Two was executed once and is now STOPPED / UNASSESSABLE after a replay-artifact integrity discrepancy. MEM-OBS-002's October 6 registration remains unchanged, with no completed prospective comparison. At the participant's request, a separate retrospective same-day account was collected on October 7; its initial text is preserved privately, source/confidence annotation and verification are incomplete, and no cognitive result is established. No recognized-field, universal information lower-bound or general external-usefulness claim is established.
+Representation Science has completed EXP-001 in Laboratory One, executed EXP-002 in Laboratory Two (STOPPED / UNASSESSABLE after a replay-artifact integrity discrepancy, preserved unchanged), merged Laboratory One records `RR-LR-007`–`RR-LR-009` and transfer working note ([PR #21](https://github.com/tradingartofwar/representation-science/pull/21)), and completed **EXP-003** in [Laboratory Three — Correlated & Non-Coherent Fault-Tree Reliability](labs/fault-tree-reliability/README.md) with byte-identical replay verification (`VERIFIED_PASS`). EXP-003 establishes bounded **H1** external conformance and bounded **H2** comparative benefit over ungrouped conventional reliability bounds across inspected cyclic-cluster topologies (`3` `T`-only certifications, `0` regressions, `3` ties), while leaving asymptotic runtime advantage over exact global BDD **OPEN** and preserving a post-freeze `E5` block-cap accounting defect without silent patching. MEM-OBS-002's October 6 registration remains unchanged, with no completed prospective comparison. No recognized-field, universal information lower-bound, or general industrial-superiority claim is established.
 
 ## Founding question
 
@@ -17,6 +17,10 @@ Representation Science has completed EXP-001 in Laboratory One. EXP-002 in Labor
 | [RR-LR-003](records/RR-LR-003-representation-failure-vs-reality.md) | Source-class failure is not physical nonexistence. |
 | [RR-LR-004](records/RR-LR-004-independent-rank.md) | Participant count, coefficient-family rank and fixed-instance orbit dimension differ. Its menu test does not isolate rank causality. |
 | [RR-LR-005](records/RR-LR-005-internal-reconstruction.md) | Missing geometric support may be internally reconstructible from retained information. |
+| [RR-LR-007](records/RR-LR-007-relaxation-rate-zero-measure.md) | Retaining the left-hand relaxation derivative restores existence certification when static feasible volume is zero. |
+| [RR-LR-008](records/RR-LR-008-block-quotient-before-truncation.md) | Collapsing strongly coupled local clusters into exact atomic block probabilities before degree-5 truncation prevents local overlap from poisoning global bounds. |
+| [RR-LR-009](records/RR-LR-009-positivity-preserving-multiscale-composition.md) | Composing normalized nonnegative probability densities caps every cross-scale spectral coefficient at 1 independently of scale count. |
+| [RR-FT-001](records/RR-FT-001-fault-tree-block-quotient-transfer.md) | External transfer (`EXP-003`): syntactic polarity gates Esary–Proschan soundness; local block-quotienting before global truncation prevents Bonferroni collapse and spanning-tree cycle loss on correlated & non-coherent fault trees. |
 
 ## EXP-001 completed
 
@@ -170,9 +174,21 @@ What changes the measurement framing: report quantity is not a demonstrated retr
 
 The raw initial account and exact prompt are preserved privately. Source/confidence annotation is unanswered, complete recall freeze is incomplete, and event evidence remains unopened. Public interpretation excludes identifying narratives and third-party details. Subsequent recall would follow analytic feedback and must be logged separately; it cannot silently enlarge the initial account.
 
+## EXP-003 completed — Laboratory Three external transfer (2026-12-16)
+
+Read the [T1 qualification packet](labs/fault-tree-reliability/QUALIFICATION-T1-2026-12-16.md), [frozen protocol](experiments/EXP-003-fault-tree-transfer-protocol.md), [results and audit](experiments/EXP-003-results-2026-12-16.md), and [RR-FT-001](records/RR-FT-001-fault-tree-block-quotient-transfer.md).
+
+**Verified freeze:** `ebd01959a8e4879b30061aee6918a7dbdd3473db`. Standalone read-only verification (`experiments/exp003_verify_run.py`) confirmed `VERIFIED_PASS`: `6/6` manifest files, `7/7` run artifacts, `36/36` primary == `36/36` replay **byte-for-byte** (`SHA-256: 889a04634e693c4663420b897cf492287ea2c758e4a15299f92dd82b60a9039b`), exact bit-for-bit agreement between exhaustive $2^N$ bitmask enumeration and memoized Shannon BDD across all 6 evaluation episodes (`E1`–`E6`) and 3 development controls (`D1`–`D3`), and `0` soundness violations in `B_COMPETENT` or `T_ADAPTIVE`.
+
+- **H1 (Cross-domain conformance): SUPPORTED (`REPRODUCED`).** First completed, integrity-certified external transfer outside Lonely Runner.
+- **H2 (Incremental usefulness vs. ungrouped conventional bounds): SUPPORTED within inspected cyclic-cluster topologies (`REPRODUCED`).** Stage 2 local block-quotienting achieved `3` `T`-only SLA certifications (`E1`, `E2`, `E6`), `0` regressions, and `3` ties (`E3`, `E4`, `E5`), reducing Stage 3 exact recovery calls from `4` to `1` and flipping ungrouped degree-5 Bonferroni's `-0.448632` collapse on `E6` to exact `0.538777`. Diagnostic unchecked Esary–Proschan committed `UNSOUND_OVERESTIMATE` on `E4` (`0.412642 > 0.381024`) and `FALSE_SAFE_CERTIFICATION` on `D2`; syntactic monotonicity gating blocked all unsound bounds.
+- **Narrowed mechanism (`REPRODUCED`):** The universal simplex bound `T_BLK_LHALF` from [RR-LR-008](records/RR-LR-008-block-quotient-before-truncation.md) did **not** carry the transfer win (inapplicable under shared separators `m0` on `E1`/`E6`; missed SLA on `E2`). The order-of-operations principle (local block-quotienting before global truncation) carried the win.
+- **Program D prospective trigger (`OBSERVED`):** `3` true positives (`E1`, `E2`, `E6`), `2` true negatives (`E3`, `E4`), `0` missed triggers, `1` false alarm (`E5`, plus `D3` in dev).
+- **Preserved defects and limits (`OPEN`):** On `E5` (a verdict tie / false alarm), peeling bipolar variables before counting `local_var_count` allowed a single 12-variable block to slip under `BLOCK_VAR_CAP = 10`; preserved without silent retroactive patching for a future versioned v2. On small $N \le 15$ domains, Stage 3 exact global BDD ran in `0.42–2.79 ms`, leaving asymptotic runtime superiority over exact global BDD **OPEN**.
+
 ## Immediate next step
 
-EXP-002 remains stopped; preserve the original freeze and all surviving outputs. Do not conduct another evaluation without a versioned decision and explicit authorization. For the memory line, retain the October 6 registration and missed appointment without substituting October 7 data or retroactively enrolling another day. The October 7 exploratory account is paused after its initial checkpoint; if resumed, preserve later annotation/cues separately, complete the recall freeze before verification, and log the overnight delay and interpretive feedback. No new observation is activated. Do not seek a longer narrative merely to increase volume; resolve source/status and checkability within an explicit scope.
+EXP-002 remains stopped; preserve the original freeze and all surviving outputs. Do not conduct another evaluation without a versioned decision and explicit authorization. Do not refit EXP-001 or EXP-003 after viewing results; any follow-up to EXP-003 (e.g., fixing the `E5` single-block variable-count check in a versioned v2, scaling to larger $N \ge 30$ fault trees against exact BDD, or qualifying Track 1 / T4 atomic decision-block compression on a public deterministic benchmark) requires a separate versioned freeze. For the memory line, retain the October 6 registration and missed appointment without substituting October 7 data or retroactively enrolling another day. The October 7 exploratory account is paused after its initial checkpoint; if resumed, preserve later annotation/cues separately, complete the recall freeze before verification, and log the overnight delay and interpretive feedback. No new observation is activated. Do not seek a longer narrative merely to increase volume; resolve source/status and checkability within an explicit scope.
 
 Do not broaden the runner scan or refit EXP-001. Its frozen versions, failures, unknowns and null limits remain preserved.
 

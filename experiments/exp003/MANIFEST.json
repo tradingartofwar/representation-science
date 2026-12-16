@@ -1,0 +1,41 @@
+{
+  "evaluation_episode_ids": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "expected_primary_invocations": 36,
+  "expected_replay_invocations": 36,
+  "experiment_id": "EXP-003",
+  "files": {
+    "experiments/exp003/arms.py": {
+      "bytes": 16424,
+      "sha256": "adbbcafdaa1c1d3af4f2724781ef1f16637846fb3c0219b8944da0a92081c08a"
+    },
+    "experiments/exp003/instances.py": {
+      "bytes": 7945,
+      "sha256": "06f5e387ea5d68974925d2cf3663e3360638d2988c0a538794cc606edff013f4"
+    },
+    "experiments/exp003/payloads_eval.json": {
+      "bytes": 8742,
+      "sha256": "8a2e8189b70fc737c21d1e43d11de60a3fce0bb196c536aba426d93560990550"
+    },
+    "experiments/exp003/reference.py": {
+      "bytes": 8077,
+      "sha256": "248d30fc6badf273c47ba0e9ed3a651297a84775175cf485675095dd492b297b"
+    },
+    "experiments/exp003/run.py": {
+      "bytes": 24847,
+      "sha256": "25d989f00ebaff61efb05742cae73090d4bcc7340f99a8a3fb99d0b73def7020"
+    },
+    "experiments/exp003_verify_run.py": {
+      "bytes": 5202,
+      "sha256": "a996718289ab454b6a5a18bb305e249734979a454e766e1fed8d578ebea6cd56"
+    }
+  },
+  "freeze_date": "2026-12-16",
+  "python_version": "3.12.16"
+}

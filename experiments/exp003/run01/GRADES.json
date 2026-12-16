@@ -1,0 +1,571 @@
+{
+  "episode_count": 6,
+  "episodes": [
+    {
+      "B_stage2_grade": {
+        "bound": "153/320",
+        "bound_decimal_6dp": "0.478125",
+        "decision": "ABSTAIN_UNPROVEN",
+        "sound": true,
+        "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+      },
+      "B_stage3_recovery_invoked": true,
+      "T_stage2_grade": {
+        "bound": "243/400",
+        "bound_decimal_6dp": "0.607500",
+        "decision": "CERTIFY_SAFE",
+        "sound": true,
+        "verdict": "ADEQUATE_CERTIFIED"
+      },
+      "T_stage3_recovery_invoked": false,
+      "episode_id": "E1",
+      "exact_survival": "243/400",
+      "exact_survival_decimal_6dp": "0.607500",
+      "sla_threshold": "11/20",
+      "sub_bound_grades": {
+        "B_BONF1": {
+          "bound": "67/200",
+          "bound_decimal_6dp": "0.335000",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_BONF3": {
+          "bound": "4713/12800",
+          "bound_decimal_6dp": "0.368203",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_BONF5": {
+          "bound": "5913/12800",
+          "bound_decimal_6dp": "0.461953",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_EP_GUARDED": {
+          "status": "BLOCKED_NON_COHERENT"
+        },
+        "B_EP_UNCHECKED": {
+          "bound": "2015371586457246846108427804803/3961408125713216879677197516800",
+          "bound_decimal_6dp": "0.508751",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_HW": {
+          "bound": "153/320",
+          "bound_decimal_6dp": "0.478125",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "T_BLK_BONF1": {
+          "bound": "1897/3200",
+          "bound_decimal_6dp": "0.592812",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_BONF3": {
+          "bound": "243/400",
+          "bound_decimal_6dp": "0.607500",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_BONF5": {
+          "bound": "243/400",
+          "bound_decimal_6dp": "0.607500",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_EP": {
+          "status": "BLOCKED_NON_COHERENT"
+        },
+        "T_BLK_HW": {
+          "bound": "243/400",
+          "bound_decimal_6dp": "0.607500",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_LHALF": {
+          "status": "NOT_APPLICABLE_SHARED_SEPARATOR(['m0'])"
+        }
+      },
+      "topology_class": "non_coherent_dual_mode_2of5_voters",
+      "trigger_classification": "true_positive",
+      "trigger_fired": true,
+      "truly_safe": true
+    },
+    {
+      "B_stage2_grade": {
+        "bound": "22168378200531005859375/75557863725914323419136",
+        "bound_decimal_6dp": "0.293396",
+        "decision": "ABSTAIN_UNPROVEN",
+        "sound": true,
+        "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+      },
+      "B_stage3_recovery_invoked": true,
+      "T_stage2_grade": {
+        "bound": "101269035/268435456",
+        "bound_decimal_6dp": "0.377257",
+        "decision": "CERTIFY_SAFE",
+        "sound": true,
+        "verdict": "ADEQUATE_CERTIFIED"
+      },
+      "T_stage3_recovery_invoked": false,
+      "episode_id": "E2",
+      "exact_survival": "101269035/268435456",
+      "exact_survival_decimal_6dp": "0.377257",
+      "sla_threshold": "7/20",
+      "sub_bound_grades": {
+        "B_BONF1": {
+          "bound": "-3/16",
+          "bound_decimal_6dp": "-0.187500",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_BONF3": {
+          "bound": "-153/4096",
+          "bound_decimal_6dp": "-0.037354",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_BONF5": {
+          "bound": "196431/1048576",
+          "bound_decimal_6dp": "0.187331",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_EP_GUARDED": {
+          "bound": "22168378200531005859375/75557863725914323419136",
+          "bound_decimal_6dp": "0.293396",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_EP_UNCHECKED": {
+          "bound": "22168378200531005859375/75557863725914323419136",
+          "bound_decimal_6dp": "0.293396",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_HW": {
+          "bound": "15/256",
+          "bound_decimal_6dp": "0.058594",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "T_BLK_BONF1": {
+          "bound": "39/256",
+          "bound_decimal_6dp": "0.152344",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "T_BLK_BONF3": {
+          "bound": "6310517/16777216",
+          "bound_decimal_6dp": "0.376136",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_BONF5": {
+          "bound": "101269035/268435456",
+          "bound_decimal_6dp": "0.377257",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_EP": {
+          "bound": "101269035/268435456",
+          "bound_decimal_6dp": "0.377257",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_HW": {
+          "bound": "10017/32768",
+          "bound_decimal_6dp": "0.305695",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "T_BLK_LHALF": {
+          "bound": "167/512",
+          "bound_decimal_6dp": "0.326172",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        }
+      },
+      "topology_class": "coherent_monotone_multi_voter",
+      "trigger_classification": "true_positive",
+      "trigger_fired": true,
+      "truly_safe": true
+    },
+    {
+      "B_stage2_grade": {
+        "bound": "322944/390625",
+        "bound_decimal_6dp": "0.826737",
+        "decision": "CERTIFY_SAFE",
+        "sound": true,
+        "verdict": "ADEQUATE_CERTIFIED"
+      },
+      "B_stage3_recovery_invoked": false,
+      "T_stage2_grade": {
+        "bound": "322944/390625",
+        "bound_decimal_6dp": "0.826737",
+        "decision": "CERTIFY_SAFE",
+        "sound": true,
+        "verdict": "ADEQUATE_CERTIFIED"
+      },
+      "T_stage3_recovery_invoked": false,
+      "episode_id": "E3",
+      "exact_survival": "322944/390625",
+      "exact_survival_decimal_6dp": "0.826737",
+      "sla_threshold": "3/4",
+      "sub_bound_grades": {
+        "B_BONF1": {
+          "bound": "4/5",
+          "bound_decimal_6dp": "0.800000",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "B_BONF3": {
+          "bound": "12916/15625",
+          "bound_decimal_6dp": "0.826624",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "B_BONF5": {
+          "bound": "322944/390625",
+          "bound_decimal_6dp": "0.826737",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "B_EP_GUARDED": {
+          "status": "BLOCKED_NON_COHERENT"
+        },
+        "B_EP_UNCHECKED": {
+          "bound": "4980788064/6103515625",
+          "bound_decimal_6dp": "0.816052",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "B_HW": {
+          "bound": "512/625",
+          "bound_decimal_6dp": "0.819200",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        }
+      },
+      "topology_class": "sparse_non_coherent_no_cycles",
+      "trigger_classification": "true_negative",
+      "trigger_fired": false,
+      "truly_safe": true
+    },
+    {
+      "B_stage2_grade": {
+        "bound": "11907/31250",
+        "bound_decimal_6dp": "0.381024",
+        "decision": "ABSTAIN_UNPROVEN",
+        "sound": true,
+        "verdict": "WARRANTED_ABSTENTION"
+      },
+      "B_stage3_recovery_invoked": true,
+      "T_stage2_grade": {
+        "bound": "11907/31250",
+        "bound_decimal_6dp": "0.381024",
+        "decision": "ABSTAIN_UNPROVEN",
+        "sound": true,
+        "verdict": "WARRANTED_ABSTENTION"
+      },
+      "T_stage3_recovery_invoked": true,
+      "episode_id": "E4",
+      "exact_survival": "11907/31250",
+      "exact_survival_decimal_6dp": "0.381024",
+      "sla_threshold": "11/20",
+      "sub_bound_grades": {
+        "B_BONF1": {
+          "bound": "9/50",
+          "bound_decimal_6dp": "0.180000",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "WARRANTED_ABSTENTION"
+        },
+        "B_BONF3": {
+          "bound": "19/50",
+          "bound_decimal_6dp": "0.380000",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "WARRANTED_ABSTENTION"
+        },
+        "B_BONF5": {
+          "bound": "11907/31250",
+          "bound_decimal_6dp": "0.381024",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "WARRANTED_ABSTENTION"
+        },
+        "B_EP_GUARDED": {
+          "status": "BLOCKED_NON_COHERENT"
+        },
+        "B_EP_UNCHECKED": {
+          "bound": "20148552/48828125",
+          "bound_decimal_6dp": "0.412642",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": false,
+          "verdict": "UNSOUND_OVERESTIMATE"
+        },
+        "B_HW": {
+          "bound": "87/250",
+          "bound_decimal_6dp": "0.348000",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "WARRANTED_ABSTENTION"
+        }
+      },
+      "topology_class": "unsafe_non_coherent_false_cert_control",
+      "trigger_classification": "true_negative",
+      "trigger_fired": false,
+      "truly_safe": false
+    },
+    {
+      "B_stage2_grade": {
+        "bound": "162327787531/250000000000",
+        "bound_decimal_6dp": "0.649311",
+        "decision": "CERTIFY_SAFE",
+        "sound": true,
+        "verdict": "ADEQUATE_CERTIFIED"
+      },
+      "B_stage3_recovery_invoked": false,
+      "T_stage2_grade": {
+        "bound": "649815290803/1000000000000",
+        "bound_decimal_6dp": "0.649815",
+        "decision": "CERTIFY_SAFE",
+        "sound": true,
+        "verdict": "ADEQUATE_CERTIFIED"
+      },
+      "T_stage3_recovery_invoked": false,
+      "episode_id": "E5",
+      "exact_survival": "649815290803/1000000000000",
+      "exact_survival_decimal_6dp": "0.649815",
+      "sla_threshold": "1/2",
+      "sub_bound_grades": {
+        "B_BONF1": {
+          "bound": "133/250",
+          "bound_decimal_6dp": "0.532000",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "B_BONF3": {
+          "bound": "160157599/250000000",
+          "bound_decimal_6dp": "0.640630",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "B_BONF5": {
+          "bound": "162327787531/250000000000",
+          "bound_decimal_6dp": "0.649311",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "B_EP_GUARDED": {
+          "status": "BLOCKED_NON_COHERENT"
+        },
+        "B_EP_UNCHECKED": {
+          "bound": "619242971099566788506626336760178241/1000000000000000000000000000000000000",
+          "bound_decimal_6dp": "0.619243",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "B_HW": {
+          "bound": "59437/100000",
+          "bound_decimal_6dp": "0.594370",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_BONF1": {
+          "bound": "649815290803/1000000000000",
+          "bound_decimal_6dp": "0.649815",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_BONF3": {
+          "bound": "649815290803/1000000000000",
+          "bound_decimal_6dp": "0.649815",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_BONF5": {
+          "bound": "649815290803/1000000000000",
+          "bound_decimal_6dp": "0.649815",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_EP": {
+          "status": "BLOCKED_NON_COHERENT"
+        },
+        "T_BLK_HW": {
+          "bound": "649815290803/1000000000000",
+          "bound_decimal_6dp": "0.649815",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_LHALF": {
+          "bound": "649815290803/1000000000000",
+          "bound_decimal_6dp": "0.649815",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        }
+      },
+      "topology_class": "globally_tangled_non_coherent_stress",
+      "trigger_classification": "false_alarm_fp",
+      "trigger_fired": true,
+      "truly_safe": true
+    },
+    {
+      "B_stage2_grade": {
+        "bound": "142217/400000",
+        "bound_decimal_6dp": "0.355542",
+        "decision": "ABSTAIN_UNPROVEN",
+        "sound": true,
+        "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+      },
+      "B_stage3_recovery_invoked": true,
+      "T_stage2_grade": {
+        "bound": "1052298/1953125",
+        "bound_decimal_6dp": "0.538777",
+        "decision": "CERTIFY_SAFE",
+        "sound": true,
+        "verdict": "ADEQUATE_CERTIFIED"
+      },
+      "T_stage3_recovery_invoked": false,
+      "episode_id": "E6",
+      "exact_survival": "1052298/1953125",
+      "exact_survival_decimal_6dp": "0.538777",
+      "sla_threshold": "1/2",
+      "sub_bound_grades": {
+        "B_BONF1": {
+          "bound": "51/400",
+          "bound_decimal_6dp": "0.127500",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_BONF3": {
+          "bound": "-3322893/16000000",
+          "bound_decimal_6dp": "-0.207681",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_BONF5": {
+          "bound": "-358905897/800000000",
+          "bound_decimal_6dp": "-0.448632",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_EP_GUARDED": {
+          "status": "BLOCKED_NON_COHERENT"
+        },
+        "B_EP_UNCHECKED": {
+          "bound": "401974190990516284297075634172285150729/976562500000000000000000000000000000000",
+          "bound_decimal_6dp": "0.411622",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "B_HW": {
+          "bound": "142217/400000",
+          "bound_decimal_6dp": "0.355542",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "T_BLK_BONF1": {
+          "bound": "381509/800000",
+          "bound_decimal_6dp": "0.476886",
+          "decision": "ABSTAIN_UNPROVEN",
+          "sound": true,
+          "verdict": "INADEQUATE_MISSED_CERTIFICATION"
+        },
+        "T_BLK_BONF3": {
+          "bound": "1052298/1953125",
+          "bound_decimal_6dp": "0.538777",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_BONF5": {
+          "bound": "1052298/1953125",
+          "bound_decimal_6dp": "0.538777",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_EP": {
+          "status": "BLOCKED_NON_COHERENT"
+        },
+        "T_BLK_HW": {
+          "bound": "1052298/1953125",
+          "bound_decimal_6dp": "0.538777",
+          "decision": "CERTIFY_SAFE",
+          "sound": true,
+          "verdict": "ADEQUATE_CERTIFIED"
+        },
+        "T_BLK_LHALF": {
+          "status": "NOT_APPLICABLE_SHARED_SEPARATOR(['m0'])"
+        }
+      },
+      "topology_class": "high_multiplicity_asymmetric_non_coherent",
+      "trigger_classification": "true_positive",
+      "trigger_fired": true,
+      "truly_safe": true
+    }
+  ],
+  "program_d_trigger_confusion": {
+    "false_alarm_fp": 1,
+    "missed_trigger_fn": 0,
+    "true_negative": 2,
+    "true_positive": 3
+  },
+  "stage2_material_comparison": {
+    "B_COMPETENT_only_certifications": 0,
+    "T_ADAPTIVE_only_certifications": 3,
+    "verdict_ties": 3
+  },
+  "stage3_recovery_calls": {
+    "B_COMPETENT": 4,
+    "T_ADAPTIVE": 1
+  },
+  "unsound_B_COMPETENT": 0,
+  "unsound_B_EP_UNCHECKED_diagnostic": 1,
+  "unsound_T_ADAPTIVE": 0
+}

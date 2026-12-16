@@ -54,6 +54,8 @@ Read [Current State](CURRENT_STATE.md), [Research Program](RESEARCH_PROGRAM.md),
 
 The [October 3 candidate assessment](labs/laboratory-two/assessment-2026-10-03/README.md) qualifies two bounded software tasks and rejects one broad transit task as framed, with evidence and unresolved limits preserved. Qualification does not select a laboratory or establish a method advantage.
 
+[Laboratory Three — Correlated & Non-Coherent Fault-Tree Reliability](labs/fault-tree-reliability/README.md) qualified Candidate T1 across all eight transfer gates and completed [EXP-003](experiments/EXP-003-results-2026-12-16.md) under freeze `ebd0195` with byte-identical replay verification (`36/36` primary == `36/36` replay, dual exact rational references). See [RR-FT-001](records/RR-FT-001-fault-tree-block-quotient-transfer.md).
+
 ## Current posture
 
 Do not rush to make Representation Science a grand theory. Build it through exact examples.

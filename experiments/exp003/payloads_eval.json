@@ -1,0 +1,583 @@
+[
+  {
+    "cut_sets": [
+      [
+        "-m0",
+        "+a0",
+        "+a1"
+      ],
+      [
+        "-m0",
+        "+a0",
+        "+a2"
+      ],
+      [
+        "-m0",
+        "+a0",
+        "+a3"
+      ],
+      [
+        "-m0",
+        "+a0",
+        "+a4"
+      ],
+      [
+        "-m0",
+        "+a1",
+        "+a2"
+      ],
+      [
+        "-m0",
+        "+a1",
+        "+a3"
+      ],
+      [
+        "-m0",
+        "+a1",
+        "+a4"
+      ],
+      [
+        "-m0",
+        "+a2",
+        "+a3"
+      ],
+      [
+        "-m0",
+        "+a2",
+        "+a4"
+      ],
+      [
+        "-m0",
+        "+a3",
+        "+a4"
+      ],
+      [
+        "+m0",
+        "+b0",
+        "+b1"
+      ],
+      [
+        "+m0",
+        "+b0",
+        "+b2"
+      ],
+      [
+        "+m0",
+        "+b0",
+        "+b3"
+      ],
+      [
+        "+m0",
+        "+b0",
+        "+b4"
+      ],
+      [
+        "+m0",
+        "+b1",
+        "+b2"
+      ],
+      [
+        "+m0",
+        "+b1",
+        "+b3"
+      ],
+      [
+        "+m0",
+        "+b1",
+        "+b4"
+      ],
+      [
+        "+m0",
+        "+b2",
+        "+b3"
+      ],
+      [
+        "+m0",
+        "+b2",
+        "+b4"
+      ],
+      [
+        "+m0",
+        "+b3",
+        "+b4"
+      ],
+      [
+        "+p0",
+        "+p1"
+      ]
+    ],
+    "description": "Non-coherent automatic failover switch selecting between two 2-of-5 voter subsystems plus independent power pair.",
+    "episode_id": "E1",
+    "sla_threshold": "11/20",
+    "split": "evaluation",
+    "topology_class": "non_coherent_dual_mode_2of5_voters",
+    "variables": {
+      "a0": "1/4",
+      "a1": "1/4",
+      "a2": "1/4",
+      "a3": "1/4",
+      "a4": "1/4",
+      "b0": "1/4",
+      "b1": "1/4",
+      "b2": "1/4",
+      "b3": "1/4",
+      "b4": "1/4",
+      "m0": "1/2",
+      "p0": "1/5",
+      "p1": "1/5"
+    }
+  },
+  {
+    "cut_sets": [
+      [
+        "+a0",
+        "+a1"
+      ],
+      [
+        "+a0",
+        "+a2"
+      ],
+      [
+        "+a0",
+        "+a3"
+      ],
+      [
+        "+a1",
+        "+a2"
+      ],
+      [
+        "+a1",
+        "+a3"
+      ],
+      [
+        "+a2",
+        "+a3"
+      ],
+      [
+        "+b0",
+        "+b1"
+      ],
+      [
+        "+b0",
+        "+b2"
+      ],
+      [
+        "+b0",
+        "+b3"
+      ],
+      [
+        "+b1",
+        "+b2"
+      ],
+      [
+        "+b1",
+        "+b3"
+      ],
+      [
+        "+b2",
+        "+b3"
+      ],
+      [
+        "+c0",
+        "+c1"
+      ],
+      [
+        "+c0",
+        "+c2"
+      ],
+      [
+        "+c0",
+        "+c3"
+      ],
+      [
+        "+c1",
+        "+c2"
+      ],
+      [
+        "+c1",
+        "+c3"
+      ],
+      [
+        "+c2",
+        "+c3"
+      ],
+      [
+        "+s0",
+        "+s1"
+      ]
+    ],
+    "description": "Fully coherent monotone system with three 2-of-4 voter subsystems plus shared bus pair.",
+    "episode_id": "E2",
+    "sla_threshold": "7/20",
+    "split": "evaluation",
+    "topology_class": "coherent_monotone_multi_voter",
+    "variables": {
+      "a0": "1/4",
+      "a1": "1/4",
+      "a2": "1/4",
+      "a3": "1/4",
+      "b0": "1/4",
+      "b1": "1/4",
+      "b2": "1/4",
+      "b3": "1/4",
+      "c0": "1/4",
+      "c1": "1/4",
+      "c2": "1/4",
+      "c3": "1/4",
+      "s0": "1/4",
+      "s1": "1/4"
+    }
+  },
+  {
+    "cut_sets": [
+      [
+        "-m0",
+        "+x0",
+        "+x1"
+      ],
+      [
+        "-m0",
+        "+x1",
+        "+x2"
+      ],
+      [
+        "+m0",
+        "+x3",
+        "+x4"
+      ],
+      [
+        "+m0",
+        "+x4",
+        "+x5"
+      ],
+      [
+        "+x6",
+        "+x7"
+      ],
+      [
+        "+x7",
+        "+x8"
+      ],
+      [
+        "+x9",
+        "+x10"
+      ]
+    ],
+    "description": "Sparse non-coherent fault tree with only disjoint/tree-like overlaps (false-alarm control for trigger).",
+    "episode_id": "E3",
+    "sla_threshold": "3/4",
+    "split": "evaluation",
+    "topology_class": "sparse_non_coherent_no_cycles",
+    "variables": {
+      "m0": "1/2",
+      "x0": "1/5",
+      "x1": "1/5",
+      "x10": "1/5",
+      "x2": "1/5",
+      "x3": "1/5",
+      "x4": "1/5",
+      "x5": "1/5",
+      "x6": "1/5",
+      "x7": "1/5",
+      "x8": "1/5",
+      "x9": "1/5"
+    }
+  },
+  {
+    "cut_sets": [
+      [
+        "-m0",
+        "+a0"
+      ],
+      [
+        "-m0",
+        "+a1",
+        "+a2"
+      ],
+      [
+        "-m0",
+        "+a3",
+        "+a4"
+      ],
+      [
+        "+m0",
+        "+b0"
+      ],
+      [
+        "+m0",
+        "+b1",
+        "+b2"
+      ],
+      [
+        "+m0",
+        "+b3",
+        "+b4"
+      ],
+      [
+        "+s0"
+      ]
+    ],
+    "description": "Non-coherent dual-mode system whose true survival falls below SLA while unchecked EP is tempted to overestimate.",
+    "episode_id": "E4",
+    "sla_threshold": "11/20",
+    "split": "evaluation",
+    "topology_class": "unsafe_non_coherent_false_cert_control",
+    "variables": {
+      "a0": "2/5",
+      "a1": "2/5",
+      "a2": "2/5",
+      "a3": "2/5",
+      "a4": "2/5",
+      "b0": "2/5",
+      "b1": "2/5",
+      "b2": "2/5",
+      "b3": "2/5",
+      "b4": "2/5",
+      "m0": "1/2",
+      "s0": "1/10"
+    }
+  },
+  {
+    "cut_sets": [
+      [
+        "+v0",
+        "+v1",
+        "-v4"
+      ],
+      [
+        "+v1",
+        "+v2",
+        "+v5"
+      ],
+      [
+        "+v2",
+        "+v3",
+        "+v6"
+      ],
+      [
+        "+v3",
+        "+v4",
+        "-v7"
+      ],
+      [
+        "+v4",
+        "+v5",
+        "+v8"
+      ],
+      [
+        "+v5",
+        "+v6",
+        "+v9"
+      ],
+      [
+        "+v6",
+        "+v7",
+        "-v10"
+      ],
+      [
+        "+v7",
+        "+v8",
+        "+v11"
+      ],
+      [
+        "+v8",
+        "+v9",
+        "+v0"
+      ],
+      [
+        "+v9",
+        "+v10",
+        "-v1"
+      ],
+      [
+        "+v10",
+        "+v11",
+        "+v2"
+      ],
+      [
+        "+v11",
+        "+v0",
+        "+v3"
+      ]
+    ],
+    "description": "Globally cross-coupled 12-variable non-coherent ring/chord mesh violating local block separation.",
+    "episode_id": "E5",
+    "sla_threshold": "1/2",
+    "split": "evaluation",
+    "topology_class": "globally_tangled_non_coherent_stress",
+    "variables": {
+      "v0": "3/10",
+      "v1": "3/10",
+      "v10": "3/10",
+      "v11": "3/10",
+      "v2": "3/10",
+      "v3": "3/10",
+      "v4": "3/10",
+      "v5": "3/10",
+      "v6": "3/10",
+      "v7": "3/10",
+      "v8": "3/10",
+      "v9": "3/10"
+    }
+  },
+  {
+    "cut_sets": [
+      [
+        "-m0",
+        "+a0",
+        "+a1",
+        "+a2"
+      ],
+      [
+        "-m0",
+        "+a0",
+        "+a1",
+        "+a3"
+      ],
+      [
+        "-m0",
+        "+a0",
+        "+a1",
+        "+a4"
+      ],
+      [
+        "-m0",
+        "+a0",
+        "+a2",
+        "+a3"
+      ],
+      [
+        "-m0",
+        "+a0",
+        "+a2",
+        "+a4"
+      ],
+      [
+        "-m0",
+        "+a0",
+        "+a3",
+        "+a4"
+      ],
+      [
+        "-m0",
+        "+a1",
+        "+a2",
+        "+a3"
+      ],
+      [
+        "-m0",
+        "+a1",
+        "+a2",
+        "+a4"
+      ],
+      [
+        "-m0",
+        "+a1",
+        "+a3",
+        "+a4"
+      ],
+      [
+        "-m0",
+        "+a2",
+        "+a3",
+        "+a4"
+      ],
+      [
+        "+m0",
+        "+b0",
+        "+b1"
+      ],
+      [
+        "+m0",
+        "+b0",
+        "+b2"
+      ],
+      [
+        "+m0",
+        "+b0",
+        "+b3"
+      ],
+      [
+        "+m0",
+        "+b0",
+        "+b4"
+      ],
+      [
+        "+m0",
+        "+b1",
+        "+b2"
+      ],
+      [
+        "+m0",
+        "+b1",
+        "+b3"
+      ],
+      [
+        "+m0",
+        "+b1",
+        "+b4"
+      ],
+      [
+        "+m0",
+        "+b2",
+        "+b3"
+      ],
+      [
+        "+m0",
+        "+b2",
+        "+b4"
+      ],
+      [
+        "+m0",
+        "+b3",
+        "+b4"
+      ],
+      [
+        "+c0",
+        "+c1"
+      ],
+      [
+        "+c0",
+        "+c2"
+      ],
+      [
+        "+c0",
+        "+c3"
+      ],
+      [
+        "+c1",
+        "+c2"
+      ],
+      [
+        "+c1",
+        "+c3"
+      ],
+      [
+        "+c2",
+        "+c3"
+      ]
+    ],
+    "description": "Asymmetric non-coherent architecture: mode-switched 3-of-5 and 2-of-5 voters plus always-active 2-of-4 cooling cluster (26 cut sets).",
+    "episode_id": "E6",
+    "sla_threshold": "1/2",
+    "split": "evaluation",
+    "topology_class": "high_multiplicity_asymmetric_non_coherent",
+    "variables": {
+      "a0": "2/5",
+      "a1": "2/5",
+      "a2": "2/5",
+      "a3": "2/5",
+      "a4": "2/5",
+      "b0": "1/4",
+      "b1": "1/4",
+      "b2": "1/4",
+      "b3": "1/4",
+      "b4": "1/4",
+      "c0": "1/5",
+      "c1": "1/5",
+      "c2": "1/5",
+      "c3": "1/5",
+      "m0": "1/2"
+    }
+  }
+]
