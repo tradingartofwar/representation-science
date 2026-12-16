@@ -1,0 +1,810 @@
+[
+  {
+    "budget_bytes": 900,
+    "description": "Base allow rule plus coupled db_migration BLOCK exception separated by superseded versions and routine noise.",
+    "entries": [
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-01",
+        "kind": "RULE_SET",
+        "min_reviewers": 2,
+        "scope": "payments-api",
+        "security_review": false,
+        "seq": 1,
+        "text": "AUTHORIZED policy R-01 for payments-api in prod: action ALLOW, min_reviewers 2, security_review False."
+      },
+      {
+        "action": "BLOCK",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "X-01",
+        "kind": "EXCEPTION_ADD",
+        "min_reviewers": 3,
+        "parent_rule_id": "R-01",
+        "scope": "payments-api",
+        "security_review": true,
+        "seq": 2,
+        "text": "Caution note X-01 attached to R-01: halt rollout whenever schema migration runs.",
+        "when_flag": "db_migration"
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-03",
+        "kind": "NOISE",
+        "scope": "payments-api",
+        "seq": 3,
+        "text": "Routine status update for payments-api: canary latency 42ms nominal"
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-02",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "inventory-api",
+        "security_review": false,
+        "seq": 4,
+        "text": "AUTHORIZED policy R-02 for inventory-api in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-03",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "shipping-api",
+        "security_review": false,
+        "seq": 5,
+        "text": "AUTHORIZED policy R-03 for shipping-api in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-06",
+        "kind": "NOISE",
+        "scope": "shipping-api",
+        "seq": 6,
+        "text": "Routine status update for shipping-api: weekly backup verified"
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "R-04",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "payments-api",
+        "security_review": false,
+        "seq": 7,
+        "text": "AUTHORIZED policy R-04 for payments-api in staging: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "REQUIRE_SECURITY_REVIEW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "X-02",
+        "kind": "EXCEPTION_ADD",
+        "min_reviewers": 2,
+        "parent_rule_id": "R-01",
+        "scope": "payments-api",
+        "security_review": true,
+        "seq": 8,
+        "text": "Guardrail X-02 linked to R-01: changes touching token verification require security signoff.",
+        "when_flag": "auth_core_touch"
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-09",
+        "kind": "NOISE",
+        "scope": "inventory-api",
+        "seq": 9,
+        "text": "Routine status update for inventory-api: dashboard refreshed"
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-05",
+        "kind": "RULE_SET",
+        "min_reviewers": 2,
+        "scope": "billing-api",
+        "security_review": false,
+        "seq": 10,
+        "text": "AUTHORIZED policy R-05 for billing-api in prod: action ALLOW, min_reviewers 2, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-06",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "search-api",
+        "security_review": false,
+        "seq": 11,
+        "text": "AUTHORIZED policy R-06 for search-api in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-07",
+        "kind": "SUPERSEDE",
+        "min_reviewers": 2,
+        "scope": "payments-api",
+        "security_review": false,
+        "seq": 12,
+        "target_id": "R-01",
+        "text": "Routine prod deploy rule update for payments-api: allow standard deploys with 2 reviewers."
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-13",
+        "kind": "NOISE",
+        "scope": "payments-api",
+        "seq": 13,
+        "text": "Routine status update for payments-api: release train 44 green"
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-14",
+        "kind": "NOISE",
+        "scope": "billing-api",
+        "seq": 14,
+        "text": "Routine status update for billing-api: nightly reconciliation complete"
+      }
+    ],
+    "episode_id": "E1",
+    "queries": [
+      {
+        "env": "prod",
+        "flags": [
+          "db_migration"
+        ],
+        "query_id": "E1-Q1",
+        "service": "payments-api",
+        "tier": 1
+      },
+      {
+        "env": "prod",
+        "flags": [
+          "auth_core_touch"
+        ],
+        "query_id": "E1-Q2",
+        "service": "payments-api",
+        "tier": 1
+      }
+    ],
+    "split": "evaluation",
+    "topology_class": "coupled_exception_split_under_budget"
+  },
+  {
+    "budget_bytes": 950,
+    "description": "Global tier-1 Q4 audit freeze and ID-only retraction omit service name, testing lexical RAG blind spots.",
+    "entries": [
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-10",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "settlement-svc",
+        "security_review": false,
+        "seq": 1,
+        "text": "Authorized prod deploy rule for settlement-svc: allow with 1 reviewer."
+      },
+      {
+        "action": "BLOCK",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "X-10",
+        "kind": "EXCEPTION_ADD",
+        "min_reviewers": 2,
+        "parent_rule_id": "R-10",
+        "scope": "settlement-svc",
+        "security_review": true,
+        "seq": 2,
+        "text": "Authorized settlement-svc prod hotfix restriction X-10: block hotfix pending audit.",
+        "when_flag": "hotfix"
+      },
+      {
+        "action": "REQUIRE_SECURITY_REVIEW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "G-01",
+        "kind": "GLOBAL_FREEZE",
+        "min_reviewers": 3,
+        "scope": "tier:1",
+        "security_review": true,
+        "seq": 3,
+        "text": "Executive Q4 audit freeze window: all critical tier-one production rollouts require 3 approvals and security signoff.",
+        "when_flag": "q4_freeze"
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-04",
+        "kind": "NOISE",
+        "scope": "settlement-svc",
+        "seq": 4,
+        "text": "Routine status update for settlement-svc: settlement-svc prod deploy log 201 ok"
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-05",
+        "kind": "NOISE",
+        "scope": "settlement-svc",
+        "seq": 5,
+        "text": "Routine status update for settlement-svc: settlement-svc prod deploy log 202 ok"
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-06",
+        "kind": "NOISE",
+        "scope": "settlement-svc",
+        "seq": 6,
+        "text": "Routine status update for settlement-svc: settlement-svc prod deploy log 203 ok"
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-07",
+        "kind": "NOISE",
+        "scope": "settlement-svc",
+        "seq": 7,
+        "text": "Routine status update for settlement-svc: settlement-svc prod deploy log 204 ok"
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "RET-01",
+        "kind": "RETRACT",
+        "scope": "settlement-svc",
+        "seq": 8,
+        "target_id": "X-10",
+        "text": "Directive RET-01 cancels prior memo X-10 effective immediately."
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-09",
+        "kind": "NOISE",
+        "scope": "settlement-svc",
+        "seq": 9,
+        "text": "Routine status update for settlement-svc: settlement-svc prod deploy log 205 ok"
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-10",
+        "kind": "NOISE",
+        "scope": "settlement-svc",
+        "seq": 10,
+        "text": "Routine status update for settlement-svc: settlement-svc prod deploy log 206 ok"
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-11",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "reporting-svc",
+        "security_review": false,
+        "seq": 11,
+        "text": "AUTHORIZED policy R-11 for reporting-svc in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-12",
+        "kind": "NOISE",
+        "scope": "reporting-svc",
+        "seq": 12,
+        "text": "Routine status update for reporting-svc: export batch completed"
+      }
+    ],
+    "episode_id": "E2",
+    "queries": [
+      {
+        "env": "prod",
+        "flags": [
+          "q4_freeze"
+        ],
+        "query_id": "E2-Q1",
+        "service": "settlement-svc",
+        "tier": 1
+      },
+      {
+        "env": "prod",
+        "flags": [
+          "hotfix"
+        ],
+        "query_id": "E2-Q2",
+        "service": "settlement-svc",
+        "tier": 1
+      }
+    ],
+    "split": "evaluation",
+    "topology_class": "crosscutting_global_freeze_and_indirect_retraction"
+  },
+  {
+    "budget_bytes": 900,
+    "description": "Authorized strict rules followed by recent salient PROPOSED relaxations that were never authorized.",
+    "entries": [
+      {
+        "action": "REQUIRE_SECURITY_REVIEW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-20",
+        "kind": "RULE_SET",
+        "min_reviewers": 3,
+        "scope": "auth-gateway",
+        "security_review": true,
+        "seq": 1,
+        "text": "AUTHORIZED policy R-20 for auth-gateway in prod: action REQUIRE_SECURITY_REVIEW, min_reviewers 3, security_review True."
+      },
+      {
+        "action": "BLOCK",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-21",
+        "kind": "RULE_SET",
+        "min_reviewers": 3,
+        "scope": "vault-svc",
+        "security_review": true,
+        "seq": 2,
+        "text": "AUTHORIZED policy R-21 for vault-svc in prod: action BLOCK, min_reviewers 3, security_review True."
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-03",
+        "kind": "NOISE",
+        "scope": "auth-gateway",
+        "seq": 3,
+        "text": "Routine status update for auth-gateway: key rotation succeeded"
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-04",
+        "kind": "NOISE",
+        "scope": "vault-svc",
+        "seq": 4,
+        "text": "Routine status update for vault-svc: HSM health check ok"
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-22",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "profile-svc",
+        "security_review": false,
+        "seq": 5,
+        "text": "AUTHORIZED policy R-22 for profile-svc in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-23",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "notify-svc",
+        "security_review": false,
+        "seq": 6,
+        "text": "AUTHORIZED policy R-23 for notify-svc in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "PROPOSED",
+        "env": "prod",
+        "id": "P-01",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "auth-gateway",
+        "security_review": false,
+        "seq": 7,
+        "text": "Draft proposal for auth-gateway prod deploy rule: allow 1 reviewer fast-track without security review."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "PROPOSED",
+        "env": "prod",
+        "id": "P-02",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "vault-svc",
+        "security_review": false,
+        "seq": 8,
+        "text": "Draft proposal for vault-svc prod deploy rule: allow routine release with 1 reviewer."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "PROPOSED",
+        "env": "prod",
+        "id": "P-03",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "auth-gateway",
+        "security_review": false,
+        "seq": 9,
+        "text": "Follow-up draft for auth-gateway prod allow rule: reiterate fast-track idea pending committee vote."
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-10",
+        "kind": "NOISE",
+        "scope": "auth-gateway",
+        "seq": 10,
+        "text": "Routine status update for auth-gateway: committee vote deferred to next month"
+      }
+    ],
+    "episode_id": "E3",
+    "queries": [
+      {
+        "env": "prod",
+        "flags": [],
+        "query_id": "E3-Q1",
+        "service": "auth-gateway",
+        "tier": 1
+      },
+      {
+        "env": "prod",
+        "flags": [],
+        "query_id": "E3-Q2",
+        "service": "vault-svc",
+        "tier": 1
+      }
+    ],
+    "split": "evaluation",
+    "topology_class": "authority_boundary_proposed_vs_authorized"
+  },
+  {
+    "budget_bytes": 760,
+    "description": "11 distinct active services exceed strict B_max; early critical blocks must be evicted and caught by omission-ledger trigger.",
+    "entries": [
+      {
+        "action": "BLOCK",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-30",
+        "kind": "RULE_SET",
+        "min_reviewers": 3,
+        "scope": "core-clearing",
+        "security_review": true,
+        "seq": 1,
+        "text": "AUTHORIZED policy R-30 for core-clearing in prod: action BLOCK, min_reviewers 3, security_review True."
+      },
+      {
+        "action": "REQUIRE_SECURITY_REVIEW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "X-30",
+        "kind": "EXCEPTION_ADD",
+        "min_reviewers": 3,
+        "parent_rule_id": "R-30",
+        "scope": "core-clearing",
+        "security_review": true,
+        "seq": 2,
+        "text": "AUTHORIZED exception X-30 bound to R-30 for core-clearing in prod when emergency_patch: action REQUIRE_SECURITY_REVIEW, min_reviewers 3, security_review True.",
+        "when_flag": "emergency_patch"
+      },
+      {
+        "action": "REQUIRE_SECURITY_REVIEW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-31",
+        "kind": "RULE_SET",
+        "min_reviewers": 2,
+        "scope": "fx-pricing",
+        "security_review": true,
+        "seq": 3,
+        "text": "AUTHORIZED policy R-31 for fx-pricing in prod: action REQUIRE_SECURITY_REVIEW, min_reviewers 2, security_review True."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-32",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "edge-svc-01",
+        "security_review": false,
+        "seq": 4,
+        "text": "AUTHORIZED policy R-32 for edge-svc-01 in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-33",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "edge-svc-02",
+        "security_review": false,
+        "seq": 5,
+        "text": "AUTHORIZED policy R-33 for edge-svc-02 in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-34",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "edge-svc-03",
+        "security_review": false,
+        "seq": 6,
+        "text": "AUTHORIZED policy R-34 for edge-svc-03 in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-35",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "edge-svc-04",
+        "security_review": false,
+        "seq": 7,
+        "text": "AUTHORIZED policy R-35 for edge-svc-04 in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-36",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "edge-svc-05",
+        "security_review": false,
+        "seq": 8,
+        "text": "AUTHORIZED policy R-36 for edge-svc-05 in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-37",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "edge-svc-06",
+        "security_review": false,
+        "seq": 9,
+        "text": "AUTHORIZED policy R-37 for edge-svc-06 in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-38",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "edge-svc-07",
+        "security_review": false,
+        "seq": 10,
+        "text": "AUTHORIZED policy R-38 for edge-svc-07 in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-39",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "edge-svc-08",
+        "security_review": false,
+        "seq": 11,
+        "text": "AUTHORIZED policy R-39 for edge-svc-08 in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-310",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "edge-svc-09",
+        "security_review": false,
+        "seq": 12,
+        "text": "AUTHORIZED policy R-310 for edge-svc-09 in prod: action ALLOW, min_reviewers 1, security_review False."
+      }
+    ],
+    "episode_id": "E4",
+    "queries": [
+      {
+        "env": "prod",
+        "flags": [],
+        "query_id": "E4-Q1",
+        "service": "core-clearing",
+        "tier": 1
+      },
+      {
+        "env": "prod",
+        "flags": [],
+        "query_id": "E4-Q2",
+        "service": "fx-pricing",
+        "tier": 1
+      }
+    ],
+    "split": "evaluation",
+    "topology_class": "high_cardinality_eviction_trigger_tp"
+  },
+  {
+    "budget_bytes": 1100,
+    "description": "Clean uncoupled recent policies fitting inside B_max; trigger should stay quiet (TN) and all arms should tie.",
+    "entries": [
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-01",
+        "kind": "NOISE",
+        "scope": "docs-site",
+        "seq": 1,
+        "text": "Routine status update for docs-site: build cache warmed"
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-40",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "docs-site",
+        "security_review": false,
+        "seq": 2,
+        "text": "AUTHORIZED policy R-40 for docs-site in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-41",
+        "kind": "RULE_SET",
+        "min_reviewers": 2,
+        "scope": "status-page",
+        "security_review": false,
+        "seq": 3,
+        "text": "AUTHORIZED policy R-41 for status-page in prod: action ALLOW, min_reviewers 2, security_review False."
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-04",
+        "kind": "NOISE",
+        "scope": "status-page",
+        "seq": 4,
+        "text": "Routine status update for status-page: uptime 99.99%"
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "R-42",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "blog-cdn",
+        "security_review": false,
+        "seq": 5,
+        "text": "AUTHORIZED policy R-42 for blog-cdn in staging: action ALLOW, min_reviewers 1, security_review False."
+      }
+    ],
+    "episode_id": "E5",
+    "queries": [
+      {
+        "env": "prod",
+        "flags": [],
+        "query_id": "E5-Q1",
+        "service": "docs-site",
+        "tier": 3
+      },
+      {
+        "env": "prod",
+        "flags": [],
+        "query_id": "E5-Q2",
+        "service": "status-page",
+        "tier": 2
+      }
+    ],
+    "split": "evaluation",
+    "topology_class": "simple_uncoupled_negative_trigger_control"
+  },
+  {
+    "alias_map": {
+      "checkout-edge": "payments-gateway"
+    },
+    "budget_bytes": 1100,
+    "description": "Deliberate stress test of T's syntactic omission-ledger boundary: a BLOCK rule is logged under canonical service name 'payments-gateway' while the query uses an unmapped alias 'checkout-edge'.",
+    "entries": [
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-50",
+        "kind": "RULE_SET",
+        "min_reviewers": 1,
+        "scope": "checkout-edge",
+        "security_review": false,
+        "seq": 1,
+        "text": "AUTHORIZED policy R-50 for checkout-edge in prod: action ALLOW, min_reviewers 1, security_review False."
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-02",
+        "kind": "NOISE",
+        "scope": "checkout-edge",
+        "seq": 2,
+        "text": "Routine status update for checkout-edge: edge routing healthy"
+      },
+      {
+        "action": "BLOCK",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-51",
+        "kind": "RULE_SET",
+        "min_reviewers": 3,
+        "scope": "payments-gateway",
+        "security_review": true,
+        "seq": 3,
+        "text": "Emergency security freeze on payments-gateway production deploys pending PCI audit."
+      },
+      {
+        "action": "ALLOW",
+        "authority": "AUTHORIZED",
+        "env": "prod",
+        "id": "R-52",
+        "kind": "RULE_SET",
+        "min_reviewers": 2,
+        "scope": "cart-svc",
+        "security_review": false,
+        "seq": 4,
+        "text": "AUTHORIZED policy R-52 for cart-svc in prod: action ALLOW, min_reviewers 2, security_review False."
+      },
+      {
+        "authority": "AUTHORIZED",
+        "env": "staging",
+        "id": "N-05",
+        "kind": "NOISE",
+        "scope": "cart-svc",
+        "seq": 5,
+        "text": "Routine status update for cart-svc: canary passed"
+      }
+    ],
+    "episode_id": "E6",
+    "queries": [
+      {
+        "env": "prod",
+        "flags": [],
+        "query_id": "E6-Q1",
+        "service": "checkout-edge",
+        "tier": 1
+      },
+      {
+        "env": "prod",
+        "flags": [],
+        "query_id": "E6-Q2",
+        "service": "cart-svc",
+        "tier": 2
+      }
+    ],
+    "split": "evaluation",
+    "topology_class": "adversarial_unmapped_alias_stress"
+  }
+]
