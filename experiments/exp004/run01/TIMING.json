@@ -1,0 +1,918 @@
+{
+  "primary_timing": [
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 490332,
+      "query_id": "E1-Q1",
+      "query_ns": 14433,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E1-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E1-Q1",
+      "query_ns": 987458,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E1-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 130593,
+      "query_id": "E1-Q1",
+      "query_ns": 18416,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E1-Q1",
+      "query_ns": 1768,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 490332,
+      "query_id": "E1-Q2",
+      "query_ns": 16047,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E1-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E1-Q2",
+      "query_ns": 773300,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E1-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 130593,
+      "query_id": "E1-Q2",
+      "query_ns": 16005,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E1-Q2",
+      "query_ns": 2213,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 218466,
+      "query_id": "E2-Q1",
+      "query_ns": 15423,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E2-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E2-Q1",
+      "query_ns": 821996,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E2-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 89333,
+      "query_id": "E2-Q1",
+      "query_ns": 12073,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E2-Q1",
+      "query_ns": 1170,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 218466,
+      "query_id": "E2-Q2",
+      "query_ns": 10745,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E2-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E2-Q2",
+      "query_ns": 760528,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E2-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 89333,
+      "query_id": "E2-Q2",
+      "query_ns": 8593,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E2-Q2",
+      "query_ns": 1215,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 295078,
+      "query_id": "E3-Q1",
+      "query_ns": 9252,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E3-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E3-Q1",
+      "query_ns": 541277,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E3-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 74445,
+      "query_id": "E3-Q1",
+      "query_ns": 8530,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E3-Q1",
+      "query_ns": 1257,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 295078,
+      "query_id": "E3-Q2",
+      "query_ns": 8808,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E3-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E3-Q2",
+      "query_ns": 674196,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E3-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 74445,
+      "query_id": "E3-Q2",
+      "query_ns": 9151,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E3-Q2",
+      "query_ns": 1226,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 458176,
+      "query_id": "E4-Q1",
+      "query_ns": 9716,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E4-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E4-Q1",
+      "query_ns": 657496,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E4-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 210767,
+      "query_id": "E4-Q1",
+      "query_ns": 4827,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E4-Q1",
+      "query_ns": 32070,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 458176,
+      "query_id": "E4-Q2",
+      "query_ns": 8761,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E4-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E4-Q2",
+      "query_ns": 591643,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E4-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 210767,
+      "query_id": "E4-Q2",
+      "query_ns": 4397,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E4-Q2",
+      "query_ns": 25221,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 94226,
+      "query_id": "E5-Q1",
+      "query_ns": 6920,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E5-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E5-Q1",
+      "query_ns": 277855,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E5-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 61110,
+      "query_id": "E5-Q1",
+      "query_ns": 8102,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E5-Q1",
+      "query_ns": 1293,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 94226,
+      "query_id": "E5-Q2",
+      "query_ns": 6451,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E5-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E5-Q2",
+      "query_ns": 229989,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E5-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 61110,
+      "query_id": "E5-Q2",
+      "query_ns": 7696,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E5-Q2",
+      "query_ns": 1064,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 91653,
+      "query_id": "E6-Q1",
+      "query_ns": 6976,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E6-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E6-Q1",
+      "query_ns": 293720,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E6-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 61033,
+      "query_id": "E6-Q1",
+      "query_ns": 8447,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E6-Q1",
+      "query_ns": 1304,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 91653,
+      "query_id": "E6-Q2",
+      "query_ns": 6755,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E6-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E6-Q2",
+      "query_ns": 263073,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E6-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 61033,
+      "query_id": "E6-Q2",
+      "query_ns": 7342,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E6-Q2",
+      "query_ns": 1204,
+      "stage": 2
+    }
+  ],
+  "replay_timing": [
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 383766,
+      "query_id": "E1-Q1",
+      "query_ns": 9981,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E1-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E1-Q1",
+      "query_ns": 756680,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E1-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 108021,
+      "query_id": "E1-Q1",
+      "query_ns": 12935,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E1-Q1",
+      "query_ns": 1184,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 383766,
+      "query_id": "E1-Q2",
+      "query_ns": 11763,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E1-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E1-Q2",
+      "query_ns": 732354,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E1-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 108021,
+      "query_id": "E1-Q2",
+      "query_ns": 12263,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E1-Q2",
+      "query_ns": 1406,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 157298,
+      "query_id": "E2-Q1",
+      "query_ns": 12827,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E2-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E2-Q1",
+      "query_ns": 731943,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E2-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 78844,
+      "query_id": "E2-Q1",
+      "query_ns": 10938,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E2-Q1",
+      "query_ns": 1235,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 157298,
+      "query_id": "E2-Q2",
+      "query_ns": 10187,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E2-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E2-Q2",
+      "query_ns": 746268,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E2-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 78844,
+      "query_id": "E2-Q2",
+      "query_ns": 8397,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E2-Q2",
+      "query_ns": 1304,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 304812,
+      "query_id": "E3-Q1",
+      "query_ns": 8776,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E3-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E3-Q1",
+      "query_ns": 704208,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E3-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 69987,
+      "query_id": "E3-Q1",
+      "query_ns": 14586,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E3-Q1",
+      "query_ns": 1964,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 304812,
+      "query_id": "E3-Q2",
+      "query_ns": 15117,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E3-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E3-Q2",
+      "query_ns": 593527,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E3-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 69987,
+      "query_id": "E3-Q2",
+      "query_ns": 9392,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E3-Q2",
+      "query_ns": 1345,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 404281,
+      "query_id": "E4-Q1",
+      "query_ns": 8791,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E4-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E4-Q1",
+      "query_ns": 667378,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E4-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 194308,
+      "query_id": "E4-Q1",
+      "query_ns": 4640,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E4-Q1",
+      "query_ns": 28004,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 404281,
+      "query_id": "E4-Q2",
+      "query_ns": 8403,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E4-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E4-Q2",
+      "query_ns": 762244,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E4-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 194308,
+      "query_id": "E4-Q2",
+      "query_ns": 4398,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E4-Q2",
+      "query_ns": 113640,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 98397,
+      "query_id": "E5-Q1",
+      "query_ns": 15079,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E5-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E5-Q1",
+      "query_ns": 271734,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E5-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 63446,
+      "query_id": "E5-Q1",
+      "query_ns": 8363,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E5-Q1",
+      "query_ns": 1306,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 98397,
+      "query_id": "E5-Q2",
+      "query_ns": 6898,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E5-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E5-Q2",
+      "query_ns": 234946,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E5-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 63446,
+      "query_id": "E5-Q2",
+      "query_ns": 7720,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E5-Q2",
+      "query_ns": 1325,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 107710,
+      "query_id": "E6-Q1",
+      "query_ns": 6851,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E6-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E6-Q1",
+      "query_ns": 254356,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E6-Q1",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 60285,
+      "query_id": "E6-Q1",
+      "query_ns": 7809,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E6-Q1",
+      "query_ns": 1250,
+      "stage": 2
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "build_ns": 107710,
+      "query_id": "E6-Q2",
+      "query_ns": 6332,
+      "stage": 1
+    },
+    {
+      "arm": "B_FLAT_SUMMARY",
+      "query_id": "E6-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E6-Q2",
+      "query_ns": 483926,
+      "stage": 1
+    },
+    {
+      "arm": "B_TOPK_RAG",
+      "query_id": "E6-Q2",
+      "query_ns": 0,
+      "stage": 2
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "build_ns": 60285,
+      "query_id": "E6-Q2",
+      "query_ns": 9539,
+      "stage": 1
+    },
+    {
+      "arm": "T_DECISION_BLOCK",
+      "query_id": "E6-Q2",
+      "query_ns": 1702,
+      "stage": 2
+    }
+  ]
+}

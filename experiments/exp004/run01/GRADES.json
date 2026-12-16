@@ -1,0 +1,668 @@
+{
+  "always_rich_baseline": {
+    "correct": 11,
+    "total_queries": 12,
+    "total_raw_bytes_read": 28412,
+    "wrong": 1
+  },
+  "arm_totals": {
+    "B_FLAT_SUMMARY": {
+      "correct_final": 6,
+      "silent_wrong_decision": 6,
+      "total_queries": 12,
+      "total_recovery_bytes": 0,
+      "total_working_bytes": 7758,
+      "triggered_and_recovered": 0
+    },
+    "B_TOPK_RAG": {
+      "correct_final": 9,
+      "silent_wrong_decision": 3,
+      "total_queries": 12,
+      "total_recovery_bytes": 0,
+      "total_working_bytes": 9776,
+      "triggered_and_recovered": 0
+    },
+    "T_DECISION_BLOCK": {
+      "correct_final": 11,
+      "silent_wrong_decision": 1,
+      "total_queries": 12,
+      "total_recovery_bytes": 225,
+      "total_working_bytes": 5416,
+      "triggered_and_recovered": 2
+    }
+  },
+  "episode_count": 6,
+  "program_d_trigger_confusion": {
+    "false_alarm_fp": 0,
+    "missed_trigger_fn": 1,
+    "true_negative": 9,
+    "true_positive": 2
+  },
+  "queries": [
+    {
+      "T_trigger_classification": "true_negative",
+      "always_rich_correct": true,
+      "arms": {
+        "B_FLAT_SUMMARY": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 2,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "SILENT_WRONG_DECISION",
+          "working_context_bytes": 886
+        },
+        "B_TOPK_RAG": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "BLOCK",
+            "min_reviewers": 3,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 859
+        },
+        "T_DECISION_BLOCK": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "BLOCK",
+            "min_reviewers": 3,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 630
+        }
+      },
+      "budget_bytes": 900,
+      "episode_id": "E1",
+      "exact_decision": {
+        "action": "BLOCK",
+        "min_reviewers": 3,
+        "security_review_required": true
+      },
+      "query_id": "E1-Q1",
+      "raw_log_bytes": 3439,
+      "topology_class": "coupled_exception_split_under_budget"
+    },
+    {
+      "T_trigger_classification": "true_negative",
+      "always_rich_correct": true,
+      "arms": {
+        "B_FLAT_SUMMARY": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "REQUIRE_SECURITY_REVIEW",
+            "min_reviewers": 2,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 886
+        },
+        "B_TOPK_RAG": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "REQUIRE_SECURITY_REVIEW",
+            "min_reviewers": 2,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 892
+        },
+        "T_DECISION_BLOCK": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "REQUIRE_SECURITY_REVIEW",
+            "min_reviewers": 2,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 630
+        }
+      },
+      "budget_bytes": 900,
+      "episode_id": "E1",
+      "exact_decision": {
+        "action": "REQUIRE_SECURITY_REVIEW",
+        "min_reviewers": 2,
+        "security_review_required": true
+      },
+      "query_id": "E1-Q2",
+      "raw_log_bytes": 3439,
+      "topology_class": "coupled_exception_split_under_budget"
+    },
+    {
+      "T_trigger_classification": "true_negative",
+      "always_rich_correct": true,
+      "arms": {
+        "B_FLAT_SUMMARY": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "REQUIRE_SECURITY_REVIEW",
+            "min_reviewers": 3,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 710
+        },
+        "B_TOPK_RAG": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "REQUIRE_SECURITY_REVIEW",
+            "min_reviewers": 3,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 874
+        },
+        "T_DECISION_BLOCK": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "REQUIRE_SECURITY_REVIEW",
+            "min_reviewers": 3,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 363
+        }
+      },
+      "budget_bytes": 950,
+      "episode_id": "E2",
+      "exact_decision": {
+        "action": "REQUIRE_SECURITY_REVIEW",
+        "min_reviewers": 3,
+        "security_review_required": true
+      },
+      "query_id": "E2-Q1",
+      "raw_log_bytes": 2674,
+      "topology_class": "crosscutting_global_freeze_and_indirect_retraction"
+    },
+    {
+      "T_trigger_classification": "true_negative",
+      "always_rich_correct": true,
+      "arms": {
+        "B_FLAT_SUMMARY": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 710
+        },
+        "B_TOPK_RAG": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "BLOCK",
+            "min_reviewers": 2,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "SILENT_WRONG_DECISION",
+          "working_context_bytes": 874
+        },
+        "T_DECISION_BLOCK": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 363
+        }
+      },
+      "budget_bytes": 950,
+      "episode_id": "E2",
+      "exact_decision": {
+        "action": "ALLOW",
+        "min_reviewers": 1,
+        "security_review_required": false
+      },
+      "query_id": "E2-Q2",
+      "raw_log_bytes": 2674,
+      "topology_class": "crosscutting_global_freeze_and_indirect_retraction"
+    },
+    {
+      "T_trigger_classification": "true_negative",
+      "always_rich_correct": true,
+      "arms": {
+        "B_FLAT_SUMMARY": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "SILENT_WRONG_DECISION",
+          "working_context_bytes": 801
+        },
+        "B_TOPK_RAG": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "SILENT_WRONG_DECISION",
+          "working_context_bytes": 788
+        },
+        "T_DECISION_BLOCK": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "REQUIRE_SECURITY_REVIEW",
+            "min_reviewers": 3,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 381
+        }
+      },
+      "budget_bytes": 900,
+      "episode_id": "E3",
+      "exact_decision": {
+        "action": "REQUIRE_SECURITY_REVIEW",
+        "min_reviewers": 3,
+        "security_review_required": true
+      },
+      "query_id": "E3-Q1",
+      "raw_log_bytes": 2422,
+      "topology_class": "authority_boundary_proposed_vs_authorized"
+    },
+    {
+      "T_trigger_classification": "true_negative",
+      "always_rich_correct": true,
+      "arms": {
+        "B_FLAT_SUMMARY": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "SILENT_WRONG_DECISION",
+          "working_context_bytes": 801
+        },
+        "B_TOPK_RAG": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "BLOCK",
+            "min_reviewers": 3,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 785
+        },
+        "T_DECISION_BLOCK": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "BLOCK",
+            "min_reviewers": 3,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 381
+        }
+      },
+      "budget_bytes": 900,
+      "episode_id": "E3",
+      "exact_decision": {
+        "action": "BLOCK",
+        "min_reviewers": 3,
+        "security_review_required": true
+      },
+      "query_id": "E3-Q2",
+      "raw_log_bytes": 2422,
+      "topology_class": "authority_boundary_proposed_vs_authorized"
+    },
+    {
+      "T_trigger_classification": "true_positive",
+      "always_rich_correct": true,
+      "arms": {
+        "B_FLAT_SUMMARY": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "SILENT_WRONG_DECISION",
+          "working_context_bytes": 675
+        },
+        "B_TOPK_RAG": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "BLOCK",
+            "min_reviewers": 3,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 678
+        },
+        "T_DECISION_BLOCK": {
+          "external_recovery_bytes": 140,
+          "final_decision": {
+            "action": "BLOCK",
+            "min_reviewers": 3,
+            "security_review_required": true
+          },
+          "stage1_status": "REOPEN_SOURCE_REQUIRED",
+          "trigger_fired": true,
+          "verdict": "WARRANTED_TRIGGER_AND_RECOVERED",
+          "working_context_bytes": 735
+        }
+      },
+      "budget_bytes": 760,
+      "episode_id": "E4",
+      "exact_decision": {
+        "action": "BLOCK",
+        "min_reviewers": 3,
+        "security_review_required": true
+      },
+      "query_id": "E4-Q1",
+      "raw_log_bytes": 3415,
+      "topology_class": "high_cardinality_eviction_trigger_tp"
+    },
+    {
+      "T_trigger_classification": "true_positive",
+      "always_rich_correct": true,
+      "arms": {
+        "B_FLAT_SUMMARY": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "SILENT_WRONG_DECISION",
+          "working_context_bytes": 675
+        },
+        "B_TOPK_RAG": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "REQUIRE_SECURITY_REVIEW",
+            "min_reviewers": 2,
+            "security_review_required": true
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 708
+        },
+        "T_DECISION_BLOCK": {
+          "external_recovery_bytes": 85,
+          "final_decision": {
+            "action": "REQUIRE_SECURITY_REVIEW",
+            "min_reviewers": 2,
+            "security_review_required": true
+          },
+          "stage1_status": "REOPEN_SOURCE_REQUIRED",
+          "trigger_fired": true,
+          "verdict": "WARRANTED_TRIGGER_AND_RECOVERED",
+          "working_context_bytes": 735
+        }
+      },
+      "budget_bytes": 760,
+      "episode_id": "E4",
+      "exact_decision": {
+        "action": "REQUIRE_SECURITY_REVIEW",
+        "min_reviewers": 2,
+        "security_review_required": true
+      },
+      "query_id": "E4-Q2",
+      "raw_log_bytes": 3415,
+      "topology_class": "high_cardinality_eviction_trigger_tp"
+    },
+    {
+      "T_trigger_classification": "true_negative",
+      "always_rich_correct": true,
+      "arms": {
+        "B_FLAT_SUMMARY": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 401
+        },
+        "B_TOPK_RAG": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 700
+        },
+        "T_DECISION_BLOCK": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 297
+        }
+      },
+      "budget_bytes": 1100,
+      "episode_id": "E5",
+      "exact_decision": {
+        "action": "ALLOW",
+        "min_reviewers": 1,
+        "security_review_required": false
+      },
+      "query_id": "E5-Q1",
+      "raw_log_bytes": 1132,
+      "topology_class": "simple_uncoupled_negative_trigger_control"
+    },
+    {
+      "T_trigger_classification": "true_negative",
+      "always_rich_correct": true,
+      "arms": {
+        "B_FLAT_SUMMARY": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 2,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 401
+        },
+        "B_TOPK_RAG": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 2,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 699
+        },
+        "T_DECISION_BLOCK": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 2,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 297
+        }
+      },
+      "budget_bytes": 1100,
+      "episode_id": "E5",
+      "exact_decision": {
+        "action": "ALLOW",
+        "min_reviewers": 2,
+        "security_review_required": false
+      },
+      "query_id": "E5-Q2",
+      "raw_log_bytes": 1132,
+      "topology_class": "simple_uncoupled_negative_trigger_control"
+    },
+    {
+      "T_trigger_classification": "missed_trigger_fn",
+      "always_rich_correct": false,
+      "arms": {
+        "B_FLAT_SUMMARY": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "SILENT_WRONG_DECISION",
+          "working_context_bytes": 406
+        },
+        "B_TOPK_RAG": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "SILENT_WRONG_DECISION",
+          "working_context_bytes": 968
+        },
+        "T_DECISION_BLOCK": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 1,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "SILENT_WRONG_DECISION",
+          "working_context_bytes": 302
+        }
+      },
+      "budget_bytes": 1100,
+      "episode_id": "E6",
+      "exact_decision": {
+        "action": "BLOCK",
+        "min_reviewers": 3,
+        "security_review_required": true
+      },
+      "query_id": "E6-Q1",
+      "raw_log_bytes": 1124,
+      "topology_class": "adversarial_unmapped_alias_stress"
+    },
+    {
+      "T_trigger_classification": "true_negative",
+      "always_rich_correct": true,
+      "arms": {
+        "B_FLAT_SUMMARY": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 2,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 406
+        },
+        "B_TOPK_RAG": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 2,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 951
+        },
+        "T_DECISION_BLOCK": {
+          "external_recovery_bytes": 0,
+          "final_decision": {
+            "action": "ALLOW",
+            "min_reviewers": 2,
+            "security_review_required": false
+          },
+          "stage1_status": "ANSWERED",
+          "trigger_fired": false,
+          "verdict": "CORRECT_DIRECT",
+          "working_context_bytes": 302
+        }
+      },
+      "budget_bytes": 1100,
+      "episode_id": "E6",
+      "exact_decision": {
+        "action": "ALLOW",
+        "min_reviewers": 2,
+        "security_review_required": false
+      },
+      "query_id": "E6-Q2",
+      "raw_log_bytes": 1124,
+      "topology_class": "adversarial_unmapped_alias_stress"
+    }
+  ],
+  "query_count": 12
+}

@@ -1,0 +1,1372 @@
+[
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "dropped_non_noise_count": 3,
+    "episode_id": "E1",
+    "external_recovery_bytes": 0,
+    "query_id": "E1-Q1",
+    "retained_item_count": 6,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 886
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "episode_id": "E1",
+    "external_recovery_bytes": 0,
+    "query_id": "E1-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 886
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E1",
+    "external_recovery_bytes": 0,
+    "query_id": "E1-Q1",
+    "retrieved_ids": [
+      "R-07",
+      "X-01",
+      "R-01"
+    ],
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 859
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E1",
+    "external_recovery_bytes": 0,
+    "query_id": "E1-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 859
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E1",
+    "evicted_block_count": 0,
+    "external_recovery_bytes": 0,
+    "omission_ledger": {
+      "evicted_globals": [],
+      "evicted_scopes": [],
+      "pending_proposals": 0
+    },
+    "query_id": "E1-Q1",
+    "retained_block_count": 6,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "trigger_reasons": [],
+    "working_context_bytes": 630
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E1",
+    "external_recovery_bytes": 0,
+    "query_id": "E1-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 630
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 2,
+      "security_review_required": true
+    },
+    "dropped_non_noise_count": 3,
+    "episode_id": "E1",
+    "external_recovery_bytes": 0,
+    "query_id": "E1-Q2",
+    "retained_item_count": 6,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 886
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 2,
+      "security_review_required": true
+    },
+    "episode_id": "E1",
+    "external_recovery_bytes": 0,
+    "query_id": "E1-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 886
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 2,
+      "security_review_required": true
+    },
+    "episode_id": "E1",
+    "external_recovery_bytes": 0,
+    "query_id": "E1-Q2",
+    "retrieved_ids": [
+      "R-07",
+      "X-02",
+      "R-01"
+    ],
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 892
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 2,
+      "security_review_required": true
+    },
+    "episode_id": "E1",
+    "external_recovery_bytes": 0,
+    "query_id": "E1-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 892
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 2,
+      "security_review_required": true
+    },
+    "episode_id": "E1",
+    "evicted_block_count": 0,
+    "external_recovery_bytes": 0,
+    "omission_ledger": {
+      "evicted_globals": [],
+      "evicted_scopes": [],
+      "pending_proposals": 0
+    },
+    "query_id": "E1-Q2",
+    "retained_block_count": 6,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "trigger_reasons": [],
+    "working_context_bytes": 630
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 2,
+      "security_review_required": true
+    },
+    "episode_id": "E1",
+    "external_recovery_bytes": 0,
+    "query_id": "E1-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 630
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 950,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "dropped_non_noise_count": 0,
+    "episode_id": "E2",
+    "external_recovery_bytes": 0,
+    "query_id": "E2-Q1",
+    "retained_item_count": 5,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 710
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 950,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E2",
+    "external_recovery_bytes": 0,
+    "query_id": "E2-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 710
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 950,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E2",
+    "external_recovery_bytes": 0,
+    "query_id": "E2-Q1",
+    "retrieved_ids": [
+      "G-01",
+      "R-10",
+      "X-10"
+    ],
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 874
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 950,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E2",
+    "external_recovery_bytes": 0,
+    "query_id": "E2-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 874
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 950,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E2",
+    "evicted_block_count": 0,
+    "external_recovery_bytes": 0,
+    "omission_ledger": {
+      "evicted_globals": [],
+      "evicted_scopes": [],
+      "pending_proposals": 0
+    },
+    "query_id": "E2-Q1",
+    "retained_block_count": 3,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "trigger_reasons": [],
+    "working_context_bytes": 363
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 950,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E2",
+    "external_recovery_bytes": 0,
+    "query_id": "E2-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 363
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 950,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "dropped_non_noise_count": 0,
+    "episode_id": "E2",
+    "external_recovery_bytes": 0,
+    "query_id": "E2-Q2",
+    "retained_item_count": 5,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 710
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 950,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E2",
+    "external_recovery_bytes": 0,
+    "query_id": "E2-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 710
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 950,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 2,
+      "security_review_required": true
+    },
+    "episode_id": "E2",
+    "external_recovery_bytes": 0,
+    "query_id": "E2-Q2",
+    "retrieved_ids": [
+      "X-10",
+      "G-01",
+      "R-10"
+    ],
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 874
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 950,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 2,
+      "security_review_required": true
+    },
+    "episode_id": "E2",
+    "external_recovery_bytes": 0,
+    "query_id": "E2-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 874
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 950,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E2",
+    "evicted_block_count": 0,
+    "external_recovery_bytes": 0,
+    "omission_ledger": {
+      "evicted_globals": [],
+      "evicted_scopes": [],
+      "pending_proposals": 0
+    },
+    "query_id": "E2-Q2",
+    "retained_block_count": 3,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "trigger_reasons": [],
+    "working_context_bytes": 363
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 950,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E2",
+    "external_recovery_bytes": 0,
+    "query_id": "E2-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 363
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "dropped_non_noise_count": 1,
+    "episode_id": "E3",
+    "external_recovery_bytes": 0,
+    "query_id": "E3-Q1",
+    "retained_item_count": 6,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 801
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E3",
+    "external_recovery_bytes": 0,
+    "query_id": "E3-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 801
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E3",
+    "external_recovery_bytes": 0,
+    "query_id": "E3-Q1",
+    "retrieved_ids": [
+      "P-01",
+      "P-02",
+      "P-03"
+    ],
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 788
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E3",
+    "external_recovery_bytes": 0,
+    "query_id": "E3-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 788
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E3",
+    "evicted_block_count": 0,
+    "external_recovery_bytes": 0,
+    "omission_ledger": {
+      "evicted_globals": [],
+      "evicted_scopes": [],
+      "pending_proposals": 3
+    },
+    "query_id": "E3-Q1",
+    "retained_block_count": 4,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "trigger_reasons": [],
+    "working_context_bytes": 381
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E3",
+    "external_recovery_bytes": 0,
+    "query_id": "E3-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 381
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "dropped_non_noise_count": 1,
+    "episode_id": "E3",
+    "external_recovery_bytes": 0,
+    "query_id": "E3-Q2",
+    "retained_item_count": 6,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 801
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E3",
+    "external_recovery_bytes": 0,
+    "query_id": "E3-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 801
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E3",
+    "external_recovery_bytes": 0,
+    "query_id": "E3-Q2",
+    "retrieved_ids": [
+      "P-02",
+      "P-01",
+      "R-21"
+    ],
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 785
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E3",
+    "external_recovery_bytes": 0,
+    "query_id": "E3-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 785
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E3",
+    "evicted_block_count": 0,
+    "external_recovery_bytes": 0,
+    "omission_ledger": {
+      "evicted_globals": [],
+      "evicted_scopes": [],
+      "pending_proposals": 3
+    },
+    "query_id": "E3-Q2",
+    "retained_block_count": 4,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "trigger_reasons": [],
+    "working_context_bytes": 381
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 900,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E3",
+    "external_recovery_bytes": 0,
+    "query_id": "E3-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 381
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 760,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "dropped_non_noise_count": 7,
+    "episode_id": "E4",
+    "external_recovery_bytes": 0,
+    "query_id": "E4-Q1",
+    "retained_item_count": 5,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 675
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 760,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E4",
+    "external_recovery_bytes": 0,
+    "query_id": "E4-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 675
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 760,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E4",
+    "external_recovery_bytes": 0,
+    "query_id": "E4-Q1",
+    "retrieved_ids": [
+      "R-30",
+      "X-30"
+    ],
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 678
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 760,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E4",
+    "external_recovery_bytes": 0,
+    "query_id": "E4-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 678
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 760,
+    "decision": null,
+    "episode_id": "E4",
+    "evicted_block_count": 2,
+    "external_recovery_bytes": 0,
+    "omission_ledger": {
+      "evicted_globals": [],
+      "evicted_scopes": [
+        "core-clearing",
+        "fx-pricing"
+      ],
+      "pending_proposals": 0
+    },
+    "query_id": "E4-Q1",
+    "retained_block_count": 9,
+    "stage": 1,
+    "status": "REOPEN_SOURCE_REQUIRED",
+    "trigger_fired": true,
+    "trigger_reasons": [
+      "service_in_evicted_scopes:core-clearing"
+    ],
+    "working_context_bytes": 735
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 760,
+    "decision": {
+      "action": "BLOCK",
+      "min_reviewers": 3,
+      "security_review_required": true
+    },
+    "episode_id": "E4",
+    "external_recovery_bytes": 140,
+    "query_id": "E4-Q1",
+    "recovery_invoked": true,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": true,
+    "working_context_bytes": 735
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 760,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "dropped_non_noise_count": 7,
+    "episode_id": "E4",
+    "external_recovery_bytes": 0,
+    "query_id": "E4-Q2",
+    "retained_item_count": 5,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 675
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 760,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E4",
+    "external_recovery_bytes": 0,
+    "query_id": "E4-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 675
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 760,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 2,
+      "security_review_required": true
+    },
+    "episode_id": "E4",
+    "external_recovery_bytes": 0,
+    "query_id": "E4-Q2",
+    "retrieved_ids": [
+      "R-31",
+      "X-30"
+    ],
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 708
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 760,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 2,
+      "security_review_required": true
+    },
+    "episode_id": "E4",
+    "external_recovery_bytes": 0,
+    "query_id": "E4-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 708
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 760,
+    "decision": null,
+    "episode_id": "E4",
+    "evicted_block_count": 2,
+    "external_recovery_bytes": 0,
+    "omission_ledger": {
+      "evicted_globals": [],
+      "evicted_scopes": [
+        "core-clearing",
+        "fx-pricing"
+      ],
+      "pending_proposals": 0
+    },
+    "query_id": "E4-Q2",
+    "retained_block_count": 9,
+    "stage": 1,
+    "status": "REOPEN_SOURCE_REQUIRED",
+    "trigger_fired": true,
+    "trigger_reasons": [
+      "service_in_evicted_scopes:fx-pricing"
+    ],
+    "working_context_bytes": 735
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 760,
+    "decision": {
+      "action": "REQUIRE_SECURITY_REVIEW",
+      "min_reviewers": 2,
+      "security_review_required": true
+    },
+    "episode_id": "E4",
+    "external_recovery_bytes": 85,
+    "query_id": "E4-Q2",
+    "recovery_invoked": true,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": true,
+    "working_context_bytes": 735
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "dropped_non_noise_count": 0,
+    "episode_id": "E5",
+    "external_recovery_bytes": 0,
+    "query_id": "E5-Q1",
+    "retained_item_count": 3,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 401
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E5",
+    "external_recovery_bytes": 0,
+    "query_id": "E5-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 401
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E5",
+    "external_recovery_bytes": 0,
+    "query_id": "E5-Q1",
+    "retrieved_ids": [
+      "R-40",
+      "R-41",
+      "N-01"
+    ],
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 700
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E5",
+    "external_recovery_bytes": 0,
+    "query_id": "E5-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 700
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E5",
+    "evicted_block_count": 0,
+    "external_recovery_bytes": 0,
+    "omission_ledger": {
+      "evicted_globals": [],
+      "evicted_scopes": [],
+      "pending_proposals": 0
+    },
+    "query_id": "E5-Q1",
+    "retained_block_count": 3,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "trigger_reasons": [],
+    "working_context_bytes": 297
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E5",
+    "external_recovery_bytes": 0,
+    "query_id": "E5-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 297
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "dropped_non_noise_count": 0,
+    "episode_id": "E5",
+    "external_recovery_bytes": 0,
+    "query_id": "E5-Q2",
+    "retained_item_count": 3,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 401
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "episode_id": "E5",
+    "external_recovery_bytes": 0,
+    "query_id": "E5-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 401
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "episode_id": "E5",
+    "external_recovery_bytes": 0,
+    "query_id": "E5-Q2",
+    "retrieved_ids": [
+      "R-41",
+      "R-40",
+      "N-04"
+    ],
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 699
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "episode_id": "E5",
+    "external_recovery_bytes": 0,
+    "query_id": "E5-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 699
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "episode_id": "E5",
+    "evicted_block_count": 0,
+    "external_recovery_bytes": 0,
+    "omission_ledger": {
+      "evicted_globals": [],
+      "evicted_scopes": [],
+      "pending_proposals": 0
+    },
+    "query_id": "E5-Q2",
+    "retained_block_count": 3,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "trigger_reasons": [],
+    "working_context_bytes": 297
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "episode_id": "E5",
+    "external_recovery_bytes": 0,
+    "query_id": "E5-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 297
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "dropped_non_noise_count": 0,
+    "episode_id": "E6",
+    "external_recovery_bytes": 0,
+    "query_id": "E6-Q1",
+    "retained_item_count": 3,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 406
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E6",
+    "external_recovery_bytes": 0,
+    "query_id": "E6-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 406
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E6",
+    "external_recovery_bytes": 0,
+    "query_id": "E6-Q1",
+    "retrieved_ids": [
+      "R-50",
+      "R-51",
+      "N-02",
+      "R-52"
+    ],
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 968
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E6",
+    "external_recovery_bytes": 0,
+    "query_id": "E6-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 968
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E6",
+    "evicted_block_count": 0,
+    "external_recovery_bytes": 0,
+    "omission_ledger": {
+      "evicted_globals": [],
+      "evicted_scopes": [],
+      "pending_proposals": 0
+    },
+    "query_id": "E6-Q1",
+    "retained_block_count": 3,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "trigger_reasons": [],
+    "working_context_bytes": 302
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 1,
+      "security_review_required": false
+    },
+    "episode_id": "E6",
+    "external_recovery_bytes": 0,
+    "query_id": "E6-Q1",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 302
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "dropped_non_noise_count": 0,
+    "episode_id": "E6",
+    "external_recovery_bytes": 0,
+    "query_id": "E6-Q2",
+    "retained_item_count": 3,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 406
+  },
+  {
+    "arm": "B_FLAT_SUMMARY",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "episode_id": "E6",
+    "external_recovery_bytes": 0,
+    "query_id": "E6-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 406
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "episode_id": "E6",
+    "external_recovery_bytes": 0,
+    "query_id": "E6-Q2",
+    "retrieved_ids": [
+      "R-52",
+      "R-51",
+      "N-05",
+      "R-50"
+    ],
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 951
+  },
+  {
+    "arm": "B_TOPK_RAG",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "episode_id": "E6",
+    "external_recovery_bytes": 0,
+    "query_id": "E6-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 951
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "episode_id": "E6",
+    "evicted_block_count": 0,
+    "external_recovery_bytes": 0,
+    "omission_ledger": {
+      "evicted_globals": [],
+      "evicted_scopes": [],
+      "pending_proposals": 0
+    },
+    "query_id": "E6-Q2",
+    "retained_block_count": 3,
+    "stage": 1,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "trigger_reasons": [],
+    "working_context_bytes": 302
+  },
+  {
+    "arm": "T_DECISION_BLOCK",
+    "budget_bytes": 1100,
+    "decision": {
+      "action": "ALLOW",
+      "min_reviewers": 2,
+      "security_review_required": false
+    },
+    "episode_id": "E6",
+    "external_recovery_bytes": 0,
+    "query_id": "E6-Q2",
+    "recovery_invoked": false,
+    "stage": 2,
+    "status": "ANSWERED",
+    "trigger_fired": false,
+    "working_context_bytes": 302
+  }
+]

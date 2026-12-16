@@ -1,0 +1,30 @@
+{
+  "GRADES.json": {
+    "bytes": 20264,
+    "sha256": "8eda1d3a4d83508fbeb6cd84fe4b33d5bc5623efb4b78e2d189f8de3ca20c0ee"
+  },
+  "PREFLIGHT.json": {
+    "bytes": 2032,
+    "sha256": "557ab4e1213a50f8df29815118337199553e12357889c6d6d0ee56c5d38b77da"
+  },
+  "PRIMARY_CANONICAL.json": {
+    "bytes": 31789,
+    "sha256": "7787edf0281c4b8f67ec1a2e9912c95d4e8394d95f836858221f7f773c6dd064"
+  },
+  "REFERENCES.json": {
+    "bytes": 9903,
+    "sha256": "2d8149cd30ead00f99fdff8fd5b0a981cf1709e6eda5478db7536163f13c1b91"
+  },
+  "REPLAY_CANONICAL.json": {
+    "bytes": 31789,
+    "sha256": "7787edf0281c4b8f67ec1a2e9912c95d4e8394d95f836858221f7f773c6dd064"
+  },
+  "REPRODUCTION.json": {
+    "bytes": 301,
+    "sha256": "c944b755dbd82aa302ba0b342ee849dcdef2ceb86d660b3a92f95a17712973d8"
+  },
+  "TIMING.json": {
+    "bytes": 17237,
+    "sha256": "2ca95468000d36b5c1d30b82a46dc880df851e048a4395c8ad928356736571d3"
+  }
+}
